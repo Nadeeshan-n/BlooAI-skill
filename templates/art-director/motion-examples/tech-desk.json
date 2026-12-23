@@ -1,0 +1,13 @@
+{
+  "id": "tech-desk",
+  "caption": "Editorial footage study. Add a cleared photograph or clip.",
+  "scenes": [
+    {
+      "title": "Inside the technology",
+      "line": "Authorized media required for this study",
+      "kind": "media",
+      "frames": 150,
+      "cue": 20
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Editorial methods
+
+- Front-load the subject and reader task. Use plain language even for technical audiences. Break lessons around one main message and add supporting examples. [GOV.UK writing guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk), [CDC Clear Communication Index](https://www.cdc.gov/ccindex/).
+- Keep attribution, evidence and corrections attached to claims across every placement. [Reuters standards](https://reutersagency.com/about/standards-values/).
+- Place essential context up front and supporting detail where readers can choose to continue. Apply this to card versus caption, with core qualifiers kept beside the claim. The Facebook unordered-card rule is a precaution from the brief. [Nielsen Norman Group on progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/).
+- Express the purpose and textual equivalent of informative graphics. Give charts an accessible summary and recheck descriptions against final assets. [W3C Images Tutorial](https://www.w3.org/WAI/tutorials/images/).
+- The MIT-licensed Marketing Skills collection offers headline editing, audience and channel planning, and topic organization in its copywriting, social-content and content-strategy modules. Its conversion framing and optional companion tooling are outside this evidence-led workflow. Bloo adopts general editorial practices without copying instructions or requiring external skills or tools. [Marketing Skills repository](https://github.com/coreyhaines31/marketingskills).
+- Load the minimum relevant references for each request and test direct use separately from discovery. [Agent Skills specification](https://agentskills.io/specification).

@@ -1,0 +1,28 @@
+{
+  "id": "model-comparison",
+  "caption": "Hypothetical illustration. Scores do not establish a ranking across tasks.",
+  "scenes": [
+    {
+      "title": "Comparing model scores",
+      "line": "Task A · fictional scores out of 100",
+      "kind": "bars",
+      "values": [
+        72,
+        57
+      ],
+      "frames": 150,
+      "cue": 65
+    },
+    {
+      "title": "Change the task",
+      "line": "Task B · fictional scores out of 100",
+      "kind": "bars",
+      "values": [
+        49,
+        81
+      ],
+      "frames": 150,
+      "cue": 65
+    }
+  ]
+}

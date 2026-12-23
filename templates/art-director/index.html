@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloo Art Direction Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ecebe4;color:#202428;font:15px system-ui}header{padding:24px 4vw;background:#202428;color:white}h1{margin:0;font-size:23px}main{display:grid;grid-template-columns:310px 1fr;gap:24px;padding:24px 4vw}aside{background:white;padding:16px;align-self:start}label{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:6px;margin:8px 0}input,select,textarea,button{font:inherit;min-width:0}button{padding:7px;margin:3px}textarea{resize:vertical}details{border-top:1px solid #ddd;padding:10px 0}summary{cursor:pointer}svg{display:block;width:100%;max-height:77vh}#status{min-height:1.5em}@media(max-width:750px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>Bloo Art Direction Studio</h1></header><main><aside>
+<label>Package<select id="package"></select></label><label>Image<select id="card"></select></label>
+<div id="controls"></div>
+<details><summary>Imported assets</summary>
+<label>SVG or PNG<input id="asset-file" type="file" accept=".svg,.png"></label>
+<label>Layer<select id="asset-layer"></select></label>
+<div id="asset-controls"></div>
+<button id="asset-copy">Duplicate layer</button><button id="asset-remove">Remove layer</button>
+<button id="asset-up">Raise layer</button><button id="asset-down">Lower layer</button>
+<label>Transparency preview<input id="asset-checker" type="checkbox"></label>
+</details>
+<button id="reset">Reset card</button><button id="duplicate">Duplicate variant</button>
+<button id="save">Save JSON</button><button id="open">Load JSON</button><input hidden type="file" accept=".json" id="file">
+<button id="svg">Export SVG</button><button id="png">Export PNG</button>
+</aside><section><p id="status" role="status"></p><div id="preview"></div></section></main>
+<script src="meshes.js"></script>
+<script src="post-design.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const copy=x=>JSON.parse(JSON.stringify(x));
+const palette=['#202428','#F0EFE8','#526FCA','#C4CBE1','#FFFFFF'];
+const base={w:1080,h:1350,layout:'top',alignment:'left',margin:80,spacing:44,size:90,weight:700,leading:1.08,tracking:-1,bodySize:32,headline:'',subhead:'',body:'',label:'BLOO / FIELD NOTES',number:'01',meta:'HYPOTHETICAL DEMONSTRATION',art:'stack',x:0,y:0,scale:1,angle:0,opacity:1,artOn:true,texture:'dots',seed:23,grain:.13,textureScale:1,textureAngle:0,blend:'normal',ink:0,paper:1,accent:2,spin:30,tilt:24,distance:7,light:115,intensity:1,material:'ceramic',roughness:.65,metalness:.1,alpha:1,shadow:true};
+const demo=[
+ {id:'hardware',name:'Hardware · Three-part assembly',cards:[{id:'HW-01',...base,headline:'Inside a modular AI accelerator',subhead:'An exploded view of the assembly',body:'The spaced layers show how separate modules fit on a shared axis.'}]},
+ {id:'agents',name:'Education · Feedback loop',cards:[{id:'ED-01',...base,art:'loop',headline:'How an agent uses feedback',subhead:'Plan, act, observe',body:'The observation informs the next plan.',texture:'lines',layout:'bottom'}]},
+ {id:'video',name:'Technical editorial · Frames and access',cards:[
+ {id:'VD-01',...base,art:'frames',headline:'How keyframes guide a clip',subhead:'Three points on one timeline',body:'This diagram shows the intended order of example frames.',texture:'lines'},
+ {id:'VD-02',...base,art:'boundary',headline:'Who can try the video tool?',subhead:'Private beta for invited teams',body:'The access boundary illustrates the invitation requirement.',number:'02',layout:'bottom',texture:'dots'}]}
+];
+demo.push(...postDemos.map(d=>({...d,cards:d.cards.map(card=>({...base,...card}))})));
+let packages=copy(demo),p=0,c=0;
+const groups={
+ Content:{headline:'text',subhead:'text',body:'area',label:'text',number:'text',meta:'text'},
+ Layout:{w:[320,2700,1],h:[320,2700,1],layout:['top','bottom'],alignment:['left','center','right'],margin:[20,200,1],spacing:[16,100,1]},
+ Typography:{size:[24,160,1],bodySize:[16,60,1],weight:[400,900,100],leading:[.8,1.6,.01],tracking:[-5,10,.1]},
+ Graphic:{art:['stack','loop','frames','boundary',...blooMeshes.catalog.map(x=>x[1])],x:[-300,300,1],y:[-300,300,1],scale:[.3,2,.01],angle:[-180,180,1],opacity:[0,1,.01],artOn:'bool',ink:[0,4,1],paper:[0,4,1],accent:[0,4,1]},
+ '3D scene':{spin:[-180,180,1],tilt:[-70,70,1],distance:[5,15,.1],light:[0,360,1],intensity:[0,2,.01],material:['ceramic','alloy','resin'],roughness:[0,1,.01],metalness:[0,1,.01],alpha:[.15,1,.01],shadow:'bool'},
+ Texture:{texture:['none','dots','lines'],seed:[0,65535,1],grain:[0,.7,.01],textureScale:[.3,3,.01],textureAngle:[-180,180,1],blend:['normal','multiply','screen']}
+};
+const spec=Object.assign({},...Object.values(groups));
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[m]));
+const card=()=>packages[p].cards[c];
+function choices(el,items,selected){el.replaceChildren(...items.map((name,i)=>new Option(name,i,i===selected,i===selected)))}
+function sync(){
+ choices($('package'),packages.map(x=>x.name),p);choices($('card'),packages[p].cards.map(x=>x.id),c);
+ for(const k of Object.keys(spec)){const el=$(k);if(el.type==='checkbox')el.checked=card()[k];else el.value=card()[k]}
+ syncAssets();
+ draw();
+}
+for(const [name,entries] of Object.entries(groups)){
+ const d=document.createElement('details');d.open=name==='Content';const s=document.createElement('summary');s.textContent=name;d.append(s);
+ for(const [k,r] of Object.entries(entries)){
+  const l=document.createElement('label');l.textContent=k;
+  let e;
+  if(Array.isArray(r)&&typeof r[0]==='string'){e=document.createElement('select');for(const v of r)e.add(new Option(v,v))}
+  else if(r==='area')e=document.createElement('textarea');
+  else {e=document.createElement('input');e.type=r==='bool'?'checkbox':Array.isArray(r)?'number':'text';if(Array.isArray(r))[e.min,e.max,e.step]=r;else e.maxLength=500}
+  e.id=k;e.addEventListener('input',()=>{if(e.validity.valid&&e.value!=='')card()[k]=e.type==='checkbox'?e.checked:e.type==='number'?e.valueAsNumber:e.value;else if(r==='text'||r==='area')card()[k]=e.value;draw()});l.append(e);d.append(l);
+ }$('controls').append(d);
+}
+function mesh(o){
+ const a=o.spin*Math.PI/180,b=o.tilt*Math.PI/180,r=o.light*Math.PI/180;
+ const faces=[[0,3,2,1],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]];
+ const list=[];
+ const rgb={ceramic:[181,192,223],alloy:[143,159,177],resin:[92,121,211]}[o.material];
+ for(let layer=0;layer<3;layer++){
+  const vertices=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]].map(([x,y,z])=>{
+   x*=1.65-layer*.16;y=y*.14+(layer-1)*.83;z*=1.23-layer*.12;
+   const X=x*Math.cos(a)+z*Math.sin(a),Z=z*Math.cos(a)-x*Math.sin(a);
+   return [X,y*Math.cos(b)-Z*Math.sin(b),Z*Math.cos(b)+y*Math.sin(b)];
+  });
+  for(const face of faces){
+   const pts=face.map(i=>vertices[i]),[u,v]=[1,2].map(i=>pts[i].map((n,k)=>n-pts[0][k]));
+   const normal=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
+   const norm=Math.hypot(...normal),depth=pts.reduce((s,v)=>s+v[2]/4,0);
+   const lit=Math.max(0,(normal[0]*Math.cos(r)+normal[1]*Math.sin(r)+normal[2]*.65)/norm);
+   const shine=Math.pow(lit,2+12*(1-o.roughness))*o.metalness*.32;
+   const shade=.48+o.intensity*(lit*.55+shine);
+   const fill='rgb('+rgb.map(n=>Math.min(255,Math.round(n*shade))).join(',')+')';
+   list.push({depth,tag:'<polygon points="'+pts.map(([x,y,z])=>[x*470/(o.distance-z),-y*470/(o.distance-z)].join(',')).join(' ')+'" fill="'+fill+'" fill-opacity="'+o.alpha+'" stroke="#F0EFE8" stroke-opacity=".48"/>'});
+  }
+ }
+ return (o.shadow?'<ellipse cx="0" cy="114" rx="142" ry="23" fill="#202428" opacity=".16"/>':'')+list.sort((a,b)=>a.depth-b.depth).map(x=>x.tag).join('');
+}
+function graphic(o,color){
+ const text=(x,y,s)=>'<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="18" text-anchor="middle">'+s+'</text>';
+ if(o.art==='stack')return mesh(o);
+ const procedural=blooMeshes.draw(o.art,o);
+ if(procedural)return procedural;
+ if(o.art==='loop')return '<g fill="none" stroke="'+color+'" stroke-width="3"><path d="M-142 28 V83 H142 V28 M-142 83 l-8 -12 m8 12 l8 -12 M-91 -8 h39 m10 0 l-12 -8 m12 8 l-12 8 M50 -8 h39 m10 0 l-12 -8 m12 8 l-12 8"/>'+[-142,0,142].map(x=>'<rect x="'+(x-48)+'" y="-36" width="96" height="58" rx="10"/>').join('')+'</g>'+text(-142,-2,'PLAN')+text(0,-2,'ACT')+text(142,-2,'OBSERVE')+text(0,110,'FEEDBACK');
+ if(o.art==='frames')return '<g fill="none" stroke="'+color+'" stroke-width="4"><path d="M-182 78H182"/>'+[-122,0,122].map((x,i)=>'<rect x="'+(x-50)+'" y="-60" width="100" height="86" rx="8"/><path d="M'+(x-33)+' 10 l'+(18+i*8)+' -35 27 35 Z M'+x+' 62 v30"/>').join('')+'</g>'+text(-122,117,'01')+text(0,117,'02')+text(122,117,'03');
+ return '<g fill="none" stroke="'+color+'" stroke-width="4"><rect x="-135" y="-76" width="270" height="140" rx="18" stroke-dasharray="8 7"/><path d="M-68 -33H68V25H-68Z M-68 -33 0 5 68 -33"/></g>'+text(0,103,'INVITED TEAMS');
+}
+function render(o){
+ const {w,h,margin:m}=o, ink=palette[o.ink],paper=palette[o.paper],accent=palette[o.accent], usable=w-2*m;
+ const x=o.alignment==='left'?m:o.alignment==='right'?w-m:w/2, anchor={left:'start',right:'end',center:'middle'}[o.alignment];
+ const ctx=document.createElement('canvas').getContext('2d');
+ let over=usable<=0;
+ function block(s,y,size,weight,family){
+  ctx.font=weight+' '+size+'px '+family+', sans-serif';
+  const measured=t=>ctx.measureText(t).width+Math.max(0,t.length-1)*o.tracking;
+  const lines=[];let row='';
+  for(const word of s.trim().split(/\s+/)){if(row&&measured(row+' '+word)>usable){lines.push(row);row=word}else row+=(row?' ':'')+word}
+  if(row)lines.push(row);
+  over ||= lines.some(t=>measured(t)>usable);
+  const tags=lines.map((line,i)=>'<text x="'+x+'" y="'+(y+i*size*o.leading)+'" text-anchor="'+anchor+'" font-family="'+family+', sans-serif" font-size="'+size+'" font-weight="'+weight+'" letter-spacing="'+o.tracking+'" fill="'+ink+'">'+esc(line)+'</text>').join('');
+  return [tags,y+lines.length*size*o.leading];
+ }
+ const slot=o.layout==='top'?.48:.51;
+ const [heading,y1]=block(o.headline,o.layout==='top'?m+o.size:h*slot+o.size,o.size,o.weight,'Outfit');
+ const [sub,y2]=block(o.subhead,y1+o.spacing,o.bodySize,700,'DM Sans');
+ const [body,y3]=block(o.body,y2+o.spacing,o.bodySize,400,'DM Sans');
+ over ||= y3> (o.layout==='top'?h*.52:h-m-25);
+ over ||= ctx.measureText(o.label).width>usable;
+ let seed=o.seed,grain='';
+ const random=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
+ if(o.texture!=='none')for(let i=0;i<360;i++){
+  const x=random()*w,y=random()*h,r=(1+random()*2)*o.textureScale;
+  grain+=o.texture==='dots'?'<circle cx="'+x+'" cy="'+y+'" r="'+r+'"/>':'<path d="M'+x+' '+y+'h'+(r*8)+'" stroke="'+ink+'"/>';
+ }
+ const artScale=Math.min(w,h)/500*o.scale;
+ const art=o.artOn?'<g transform="translate('+(w/2+o.x)+' '+(h*(o.layout==='top'?.72:.29)+o.y)+') rotate('+o.angle+') scale('+artScale+')" opacity="'+o.opacity+'">'+graphic(o,accent)+'</g>':'';
+ const mark=(x,y,s,anchor='start')=>'<text x="'+x+'" y="'+y+'" fill="'+ink+'" text-anchor="'+anchor+'" font-family="DM Sans, sans-serif" font-size="18" letter-spacing="2">'+esc(s)+'</text>';
+ return {over,svg:'<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(o.headline)+'">'+(transparent?'':'<rect width="'+w+'" height="'+h+'" fill="'+paper+'"/>')+'<g fill="'+ink+'" opacity="'+o.grain+'" style="mix-blend-mode:'+o.blend+'" transform="rotate('+o.textureAngle+' '+w/2+' '+h/2+')">'+grain+'</g>'+art+renderAssets(o)+mark(m,m*.53,o.label)+heading+sub+body+mark(m,h-m*.42,o.meta)+mark(w-m,h-m*.42,o.number,'end')+'</svg>'};
+}
+function draw(){const a=render(card());$('preview').innerHTML=a.svg;const isMesh=card().art==='stack'||blooMeshes.catalog.some(x=>x[1]===card().art);$('status').textContent=(a.over?'Text may overflow its region. ':'')+(isMesh?'Perspective-projected 3D mesh · SVG export. ':'Vector illustration. ')+card().w+' × '+card().h+' · Verify fonts and contrast before publication.'}
+function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)}
+const filename=()=>card().id.replace(/[^a-z0-9-]/gi,'_');
+$('package').onchange=e=>{p=+e.target.value;c=0;sync()};$('card').onchange=e=>{c=+e.target.value;sync()};
+$('reset').onclick=()=>{const original=demo.find(d=>d.id===packages[p].id)?.cards.find(d=>d.id===card().id);packages[p].cards[c]=original?copy(original):{...base,id:card().id};sync()};
+$('duplicate').onclick=()=>{const o=copy(card());let i=2;while(packages[p].cards.some(x=>x.id===o.id+'-v'+i))i++;o.id+='-v'+i;packages[p].cards.push(o);c=packages[p].cards.length-1;sync()};
+$('save').onclick=()=>download(new Blob([JSON.stringify({version:1,packages,p,c},null,2)],{type:'application/json'}),'bloo-studio.json');
+$('open').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ try{
+  const f=e.target.files[0];if(!f)return;if(f.size>24000000)throw Error('File exceeds limit');
+  const d=JSON.parse(await f.text());if(d.version!==1||!Array.isArray(d.packages)||!d.packages.length||d.packages.length>30)throw Error('Invalid package');
+  const next=d.packages.map(pack=>{
+   if(typeof pack.id!=='string'||typeof pack.name!=='string'||!Array.isArray(pack.cards)||!pack.cards.length||pack.cards.length>50)throw Error('Invalid cards');
+   return {id:pack.id,name:pack.name,caption:typeof pack.caption==='string'?pack.caption.slice(0,4000):'',cards:pack.cards.map(o=>{
+    if(typeof o.id!=='string')throw Error('Missing card ID');
+    const fresh={id:o.id};
+    for(const [k,r] of Object.entries(spec)){
+     const v=o[k];const valid=Array.isArray(r)?typeof r[0]==='number'?Number.isFinite(v)&&v>=r[0]&&v<=r[1]&&(!['w','h','seed','ink','paper','accent'].includes(k)||Number.isInteger(v)):r.includes(v):r==='bool'?typeof v==='boolean':typeof v==='string'&&v.length<=500;
+     if(!valid)throw Error('Invalid '+k);fresh[k]=v;
+    }fresh.layers=validateLayers(o.layers);fresh.chart=validChart(o.chart);return fresh;
+   })};
+  });
+  packages=next;p=Number.isInteger(d.p)&&next[d.p]?d.p:0;c=Number.isInteger(d.c)&&next[p].cards[d.c]?d.c:0;sync();
+ }catch(err){$('status').textContent='Load failed · '+err.message}finally{e.target.value=''}
+};
+$('svg').onclick=()=>download(new Blob([render(card()).svg],{type:'image/svg+xml'}),filename()+'.svg');
+$('png').onclick=()=>{
+ const o=copy(card()),a=render(o),img=new Image(),name=filename(),url=URL.createObjectURL(new Blob([a.svg],{type:'image/svg+xml'}));
+ img.onload=()=>{try{const canvas=document.createElement('canvas');canvas.width=o.w;canvas.height=o.h;canvas.getContext('2d').drawImage(img,0,0);canvas.toBlob(b=>{if(b)download(b,name+'.png');else $('status').textContent='PNG encoding failed'},'image/png')}finally{URL.revokeObjectURL(url)}};
+ img.onerror=()=>{URL.revokeObjectURL(url);$('status').textContent='PNG rasterization failed'};img.src=url;
+};
+let layerIndex=0,transparent=false;
+const layers=()=>card().layers??=[];
+const assetFields={x:[-2160,2160],y:[-2160,2160],size:[1,3000],rotation:[-360,360],opacity:[0,1],visible:null};
+function safeSvg(xml){
+ const doc=new DOMParser().parseFromString(xml,'image/svg+xml'),root=doc.documentElement;
+ if(root.localName!=='svg'||root.namespaceURI!=='http://www.w3.org/2000/svg'||doc.doctype||doc.querySelector('parsererror'))throw Error('Invalid SVG');
+ const tags=new Set('svg g title desc path rect circle ellipse line polyline polygon'.split(' '));
+ const attrs=new Set('xmlns width height viewBox x y x1 x2 y1 y2 cx cy r rx ry d points fill stroke stroke-width stroke-linecap stroke-linejoin stroke-dasharray stroke-opacity fill-opacity fill-rule opacity transform id'.split(' '));
+ for(const node of [root,...root.querySelectorAll('*')]){
+  if(!tags.has(node.localName)||node.namespaceURI!==root.namespaceURI)throw Error('Unsupported SVG element');
+  for(const a of node.attributes)if(!attrs.has(a.name)||/url\s*\(|[<>]/i.test(a.value))throw Error('Unsupported SVG attribute');
+ }
+ return new XMLSerializer().serializeToString(root);
+}
+function validateLayers(items=[]){
+ if(!Array.isArray(items)||items.length>24)throw Error('Invalid asset layers');
+ return items.map(o=>{
+  if(typeof o.name!=='string'||o.name.length>255||typeof o.src!=='string'||o.src.length>4500000)throw Error('Invalid asset');
+  let src=o.src;
+  const prefix='data:image/svg+xml,';
+  if(src.startsWith(prefix))src=prefix+encodeURIComponent(safeSvg(decodeURIComponent(src.slice(prefix.length))));
+  else if(!/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/=]+$/.test(src))throw Error('Invalid PNG data');
+  const result={name:o.name,src};
+  for(const [key,range] of Object.entries(assetFields)){
+   const v=o[key];if(range?(!Number.isFinite(v)||v<range[0]||v>range[1]):typeof v!=='boolean')throw Error('Invalid layer '+key);
+   result[key]=v;
+  }return result;
+ });
+}
+function renderAssets(o){
+ return (o.layers??[]).filter(l=>l.visible).map(l=>'<image href="'+esc(l.src)+'" x="'+(-l.size/2)+'" y="'+(-l.size/2)+'" width="'+l.size+'" height="'+l.size+'" opacity="'+l.opacity+'" transform="translate('+(o.w/2+l.x)+' '+(o.h/2+l.y)+') rotate('+l.rotation+')"/>').join('');
+}
+function syncAssets(){
+ layerIndex=Math.max(0,Math.min(layerIndex,layers().length-1));
+ choices($('asset-layer'),layers().map(l=>l.name),layerIndex);
+ $('asset-controls').replaceChildren();const selected=layers()[layerIndex];
+ if(!selected)return;
+ for(const [key,range] of Object.entries(assetFields)){
+  const label=document.createElement('label'),input=document.createElement('input');
+  label.textContent=key;input.type=range?'number':'checkbox';
+  if(range){[input.min,input.max]=range;input.step=key==='opacity'?.01:1;input.value=selected[key]}else input.checked=selected[key];
+  input.oninput=()=>{if(input.validity.valid&&(input.type==='checkbox'||input.value!=='')){selected[key]=range?input.valueAsNumber:input.checked;draw()}};
+  label.append(input);$('asset-controls').append(label);
+ }
+}
+$('asset-file').onchange=async e=>{
+ const f=e.target.files[0], target=card();
+ try{
+  if(!f)return;if(f.size>3000000)throw Error('File too large');
+  let src;
+  if(/\.svg$/i.test(f.name))src='data:image/svg+xml,'+encodeURIComponent(safeSvg(await f.text()));
+  else if(/\.png$/i.test(f.name))src=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(f)});
+  else throw Error('Choose SVG or PNG');
+  const current=target.layers??[];
+  target.layers=validateLayers([...current,{name:f.name,src,x:0,y:0,size:432,rotation:0,opacity:1,visible:true}]);
+  if(card()===target){layerIndex=target.layers.length-1;syncAssets();draw()}
+ }catch(err){$('status').textContent='Import failed · '+err.message}finally{e.target.value=''}
+};
+$('asset-layer').onchange=e=>{layerIndex=+e.target.value;syncAssets()};
+$('asset-copy').onclick=()=>{const all=layers(),l=all[layerIndex];if(l&&all.length<24){all.splice(++layerIndex,0,{...l,name:(l.name.slice(0,245)+' copy')});syncAssets();draw()}};
+$('asset-remove').onclick=()=>{layers().splice(layerIndex,1);syncAssets();draw()};
+function reorder(delta){const all=layers(),next=layerIndex+delta;if(!all[next]||!all[layerIndex])return;[all[layerIndex],all[next]]=[all[next],all[layerIndex]];layerIndex=next;syncAssets();draw()}
+$('asset-up').onclick=()=>reorder(1);
+$('asset-down').onclick=()=>reorder(-1);
+$('asset-checker').onchange=e=>{transparent=e.target.checked;$('preview').style.background=transparent?'repeating-conic-gradient(#ddd 0% 25%, #fff 0% 50%) 0 0 / 20px 20px':'';draw()};
+const baseRender=render;
+render=o=>{
+ const result=baseRender(o);
+ return {...result,svg:result.svg.replace(/<\/svg>$/,postChart(o,esc)+'</svg>')};
+};
+const postPanel=document.createElement('details');
+postPanel.innerHTML='<summary>Post proof and export</summary><label>Canvas preset<select id="post-size"><option value="">Custom</option><option>1080 × 1350</option><option>1080 × 1080</option><option>1080 × 1920</option><option>1920 × 1080</option><option>2160 × 2700</option></select></label><label>Mobile proof<input type="checkbox" id="post-mobile"></label><label>Safe area and grid<input type="checkbox" id="post-grid"></label><label>Main caption<textarea id="post-caption"></textarea></label><button id="post-export">Export package PNGs</button>';
+$('controls').append(postPanel);
+$('post-caption').oninput=e=>packages[p].caption=e.target.value;
+$('post-size').onchange=e=>{
+ if(!e.target.value)return;
+ const [w,h]=e.target.value.split(' × ').map(Number);
+ Object.assign(card(),{w,h,margin:Math.round(Math.min(w,h)*.074)});
+ sync();
+};
+$('post-mobile').onchange=()=>draw();
+$('post-grid').onchange=()=>draw();
+const drawBase=draw;
+draw=()=>{
+ drawBase();
+ $('post-caption').value=packages[p].caption??'';
+ const preview=$('preview');
+ preview.style.maxWidth=$('post-mobile').checked?'360px':'';
+ preview.style.position='relative';
+ if($('post-grid').checked){
+  const guide=document.createElement('div');
+  guide.style.cssText='position:absolute;inset:7%;border:1px dashed #526fca;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#526fca55 calc(25% - 1px) 25%)';
+  preview.append(guide);
+ }
+};
+async function postPng(o){
+ validatePostCard(o);
+ await document.fonts.ready;
+ const proof=render(o);if(proof.over)throw Error('Text overflows on '+o.id);
+ const url=URL.createObjectURL(new Blob([proof.svg],{type:'image/svg+xml'}));
+ try{
+  const img=new Image();img.src=url;await img.decode();
+  const canvas=document.createElement('canvas');canvas.width=o.w;canvas.height=o.h;
+  canvas.getContext('2d').drawImage(img,0,0);
+  const png=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  if(!png)throw Error('PNG encoding failed');
+  const header=new DataView(await png.slice(0,24).arrayBuffer());
+  if(header.getUint32(16)!==o.w||header.getUint32(20)!==o.h)throw Error('PNG dimensions mismatch');
+  return png;
+ }finally{URL.revokeObjectURL(url)}
+}
+$('post-export').onclick=async()=>{
+ const design=copy(packages[p]);const button=$('post-export'), previousTransparency=transparent;
+ button.disabled=true;transparent=false;
+ try{
+  if(new Set(design.cards.map(o=>o.id)).size!==design.cards.length)throw Error('Duplicate image ID');
+  const pngs=[];
+  for(const o of design.cards)pngs.push([await postPng(o),o.id+'.png']);
+  for(const [blob,name] of pngs)download(blob,name);
+  $('status').textContent=pngs.length+' individually encoded PNGs sent to browser downloads.';
+ }catch(e){$('status').textContent='Package export failed · '+e.message}
+ finally{transparent=previousTransparency;button.disabled=false}
+};
+sync();
+</script></html>

@@ -1,0 +1,20 @@
+{
+  "id": "agent-feedback",
+  "caption": "An observation can inform the next plan.",
+  "scenes": [
+    {
+      "title": "How agents use feedback",
+      "line": "A tool returns an observation",
+      "kind": "loop",
+      "frames": 120,
+      "cue": 54
+    },
+    {
+      "title": "The next decision",
+      "line": "The observation informs the next plan",
+      "kind": "assembly",
+      "frames": 120,
+      "cue": 54
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Local production output and scratch work
+/outputs/
+/.scratch/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

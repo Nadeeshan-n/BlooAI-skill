@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "assetId": "agents-branching-plan",
+      "contentId": "demo-agents",
+      "creativeProjectId": "3d-demo-agents",
+      "imageIds": [
+        "AGENTS-01"
+      ],
+      "name": "branching-plan",
+      "category": "3d",
+      "purpose": "A decision branches into two candidate paths",
+      "concept": "A decision branches into two candidate paths",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "agents/branching-plan-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "agents/branching-plan-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            0,
+            0,
+            1.4,
+            0.32,
+            1.4,
+            0
+          ],
+          [
+            -0.8,
+            0.55,
+            0,
+            0.84,
+            0.24,
+            0.83,
+            1
+          ],
+          [
+            0.8,
+            0.55,
+            0,
+            0.84,
+            0.24,
+            0.83,
+            1
+          ],
+          [
+            0,
+            -0.55,
+            0,
+            0.9,
+            0.24,
+            0.9,
+            2
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "agents-tool-coupler",
+      "contentId": "demo-agents",
+      "creativeProjectId": "3d-demo-agents",
+      "imageIds": [
+        "AGENTS-02"
+      ],
+      "name": "tool-coupler",
+      "category": "3d",
+      "purpose": "A keyed plug aligns with a tool socket",
+      "concept": "A keyed plug aligns with a tool socket",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "agents/tool-coupler-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "agents/tool-coupler-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            0,
+            -0.73,
+            1.8,
+            1.3,
+            0.52,
+            0
+          ],
+          [
+            -0.67,
+            0,
+            0,
+            0.44,
+            1.3,
+            1.05,
+            1
+          ],
+          [
+            0.67,
+            0,
+            0,
+            0.44,
+            1.3,
+            1.05,
+            1
+          ],
+          [
+            0,
+            -0.22,
+            1,
+            0.74,
+            0.55,
+            0.98,
+            2
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "agents-return-loop",
+      "contentId": "demo-agents",
+      "creativeProjectId": "3d-demo-agents",
+      "imageIds": [
+        "AGENTS-03"
+      ],
+      "name": "return-loop",
+      "category": "3d",
+      "purpose": "A curved path returns feedback to the starting point",
+      "concept": "A curved path returns feedback to the starting point",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "agents/return-loop-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "agents/return-loop-v01.obj",
+      "geometry": {
+        "kind": "sweep",
+        "params": [
+          1.05,
+          0.24,
+          0,
+          5.55,
+          32,
+          1
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "video-frame-gate",
+      "contentId": "demo-video",
+      "creativeProjectId": "3d-demo-video",
+      "imageIds": [
+        "VIDEO-01"
+      ],
+      "name": "frame-gate",
+      "category": "3d",
+      "purpose": "A single frame creates an opening for the scene",
+      "concept": "A single frame creates an opening for the scene",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "video/frame-gate-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "video/frame-gate-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            0.66,
+            0,
+            2.1,
+            0.23,
+            0.45,
+            0
+          ],
+          [
+            0,
+            -0.66,
+            0,
+            2.1,
+            0.23,
+            0.45,
+            0
+          ],
+          [
+            -0.94,
+            0,
+            0,
+            0.22,
+            1.13,
+            0.45,
+            1
+          ],
+          [
+            0.94,
+            0,
+            0,
+            0.22,
+            1.13,
+            0.45,
+            1
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "video-timeline-steps",
+      "contentId": "demo-video",
+      "creativeProjectId": "3d-demo-video",
+      "imageIds": [
+        "VIDEO-02"
+      ],
+      "name": "timeline-steps",
+      "category": "3d",
+      "purpose": "Successive positions move from low to high",
+      "concept": "Successive positions move from low to high",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "video/timeline-steps-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "video/timeline-steps-v01.obj",
+      "geometry": {
+        "kind": "steps",
+        "params": [
+          6,
+          0.31,
+          0.27,
+          0.7
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "video-morph-ribbon",
+      "contentId": "demo-video",
+      "creativeProjectId": "3d-demo-video",
+      "imageIds": [
+        "VIDEO-03"
+      ],
+      "name": "morph-ribbon",
+      "category": "3d",
+      "purpose": "A swept ribbon changes orientation across its length",
+      "concept": "A swept ribbon changes orientation across its length",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "video/morph-ribbon-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "video/morph-ribbon-v01.obj",
+      "geometry": {
+        "kind": "sweep",
+        "params": [
+          0.91,
+          0.33,
+          0.15,
+          4.1,
+          36,
+          2
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "hardware-processor-die",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "3d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-01"
+      ],
+      "name": "processor-die",
+      "category": "3d",
+      "purpose": "An elevated die connects to surrounding contacts",
+      "concept": "An elevated die connects to surrounding contacts",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "hardware/processor-die-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "hardware/processor-die-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            0,
+            0,
+            2.1,
+            0.24,
+            1.75,
+            0
+          ],
+          [
+            0,
+            0.24,
+            0,
+            1.06,
+            0.25,
+            0.94,
+            1
+          ],
+          [
+            -0.69,
+            0.15,
+            0,
+            0.16,
+            0.09,
+            1.29,
+            2
+          ],
+          [
+            0.69,
+            0.15,
+            0,
+            0.16,
+            0.09,
+            1.29,
+            2
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "hardware-compute-stack",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "3d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-02"
+      ],
+      "name": "compute-stack",
+      "category": "3d",
+      "purpose": "Separated layers share an assembly axis",
+      "concept": "Separated layers share an assembly axis",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "hardware/compute-stack-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "hardware/compute-stack-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            -0.67,
+            0,
+            2.1,
+            0.2,
+            1.55,
+            0
+          ],
+          [
+            0,
+            -0.04,
+            0,
+            1.78,
+            0.25,
+            1.44,
+            1
+          ],
+          [
+            0,
+            0.63,
+            0,
+            1.41,
+            0.18,
+            1.22,
+            2
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    },
+    {
+      "assetId": "hardware-parallel-backplane",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "3d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-03"
+      ],
+      "name": "parallel-backplane",
+      "category": "3d",
+      "purpose": "Multiple lanes feed the same receiving plate",
+      "concept": "Multiple lanes feed the same receiving plate",
+      "classification": "native procedural mesh with projected SVG",
+      "exports": [
+        {
+          "path": "hardware/parallel-backplane-v01.svg",
+          "format": "svg",
+          "width": 1024,
+          "height": 1024,
+          "transparency": "transparent background"
+        }
+      ],
+      "editableSource": "hardware/parallel-backplane-v01.obj",
+      "geometry": {
+        "kind": "blocks",
+        "params": [
+          [
+            0,
+            0,
+            -0.58,
+            2.3,
+            0.48,
+            0.42,
+            0
+          ],
+          [
+            -0.79,
+            0,
+            0.2,
+            0.28,
+            0.25,
+            1.32,
+            1
+          ],
+          [
+            0,
+            0,
+            0.2,
+            0.28,
+            0.25,
+            1.32,
+            1
+          ],
+          [
+            0.79,
+            0,
+            0.2,
+            0.28,
+            0.25,
+            1.32,
+            2
+          ]
+        ]
+      },
+      "material": "illustrative blue/orbit/charcoal palette with directional face shading",
+      "lighting": {
+        "direction": [
+          -0.36,
+          0.7,
+          0.61
+        ],
+        "ambient": 0.55,
+        "directional": 0.64
+      },
+      "camera": {
+        "yaw": 35,
+        "tilt": 68,
+        "distance": 6
+      },
+      "shadow": null,
+      "texturePaths": [],
+      "seed": null,
+      "generatorVersion": 1,
+      "source": "Original Bloo demo construction",
+      "rights": "Original project work",
+      "variantOf": null,
+      "originality": "construction compared within these three demos",
+      "technicalValidation": "generated mesh indices, projection and determinism checked",
+      "reviewStatus": "unapproved prototype; visual review pending"
+    }
+  ]
+}

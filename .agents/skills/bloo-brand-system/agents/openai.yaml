@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bloo Brand System"
+  short_description: "Apply Bloo brand decisions and review content"
+  default_prompt: "Use $bloo-brand-system to check this draft against approved Bloo decisions and flag missing assets."

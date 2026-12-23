@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bloo AI News Researcher"
+  short_description: "Discover AI news and verify claims for Bloo"
+  default_prompt: "Use $bloo-ai-news-researcher to verify this AI announcement and explain who has access."

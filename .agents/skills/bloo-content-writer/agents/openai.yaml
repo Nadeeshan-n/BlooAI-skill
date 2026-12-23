@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bloo Content Writer"
+  short_description: "Write evidence-linked Bloo editorial packages"
+  default_prompt: "Use $bloo-content-writer to turn this research into one Facebook post and choose the smallest useful image set."

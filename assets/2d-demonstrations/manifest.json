@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "assetId": "agents-planning-network",
+      "contentId": "demo-agents",
+      "creativeProjectId": "2d-demo-agents",
+      "imageIds": [
+        "AGENTS-01"
+      ],
+      "name": "planning-network",
+      "category": "vector",
+      "purpose": "Branch two candidate paths and emphasize the selected plan",
+      "concept": "Branch two candidate paths and emphasize the selected plan",
+      "exports": [
+        {
+          "path": "agents/planning-network-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "agents-tool-coupler",
+      "contentId": "demo-agents",
+      "creativeProjectId": "2d-demo-agents",
+      "imageIds": [
+        "AGENTS-02"
+      ],
+      "name": "tool-coupler",
+      "category": "vector",
+      "purpose": "Show a tool request entering a compatible socket",
+      "concept": "Show a tool request entering a compatible socket",
+      "exports": [
+        {
+          "path": "agents/tool-coupler-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "agents-feedback-loop",
+      "contentId": "demo-agents",
+      "creativeProjectId": "2d-demo-agents",
+      "imageIds": [
+        "AGENTS-03"
+      ],
+      "name": "feedback-loop",
+      "category": "vector",
+      "purpose": "Return an observation to the next decision",
+      "concept": "Return an observation to the next decision",
+      "exports": [
+        {
+          "path": "agents/feedback-loop-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "video-keyframe-window",
+      "contentId": "demo-video",
+      "creativeProjectId": "2d-demo-video",
+      "imageIds": [
+        "VIDEO-01"
+      ],
+      "name": "keyframe-window",
+      "category": "vector",
+      "purpose": "Identify a selected landscape frame",
+      "concept": "Identify a selected landscape frame",
+      "exports": [
+        {
+          "path": "video/keyframe-window-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "video-time-easing",
+      "contentId": "demo-video",
+      "creativeProjectId": "2d-demo-video",
+      "imageIds": [
+        "VIDEO-02"
+      ],
+      "name": "time-easing",
+      "category": "vector",
+      "purpose": "Show changing progression along a timeline",
+      "concept": "Show changing progression along a timeline",
+      "exports": [
+        {
+          "path": "video/time-easing-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "video-shape-morph",
+      "contentId": "demo-video",
+      "creativeProjectId": "2d-demo-video",
+      "imageIds": [
+        "VIDEO-03"
+      ],
+      "name": "shape-morph",
+      "category": "vector",
+      "purpose": "Overlay two outlines within one transformation",
+      "concept": "Overlay two outlines within one transformation",
+      "exports": [
+        {
+          "path": "video/shape-morph-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "hardware-processor-die",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "2d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-01"
+      ],
+      "name": "processor-die",
+      "category": "vector",
+      "purpose": "Expose the processor core and outward contacts",
+      "concept": "Expose the processor core and outward contacts",
+      "exports": [
+        {
+          "path": "hardware/processor-die-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "hardware-architecture-layers",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "2d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-02"
+      ],
+      "name": "architecture-layers",
+      "category": "vector",
+      "purpose": "Show separated tiers aligned along one axis",
+      "concept": "Show separated tiers aligned along one axis",
+      "exports": [
+        {
+          "path": "hardware/architecture-layers-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "hardware-parallel-bus",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "2d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-03"
+      ],
+      "name": "parallel-bus",
+      "category": "vector",
+      "purpose": "Route three data lanes to a shared destination",
+      "concept": "Route three data lanes to a shared destination",
+      "exports": [
+        {
+          "path": "hardware/parallel-bus-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "original authored geometry",
+      "generatorVersion": 1,
+      "seed": null,
+      "parameters": null,
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    },
+    {
+      "assetId": "hardware-contact-grain",
+      "contentId": "demo-hardware",
+      "creativeProjectId": "2d-demo-hardware",
+      "imageIds": [
+        "HARDWARE-01"
+      ],
+      "name": "contact-grain",
+      "category": "texture",
+      "purpose": "Subtle dispersed contact texture",
+      "concept": "Subtle dispersed contact texture",
+      "exports": [
+        {
+          "path": "hardware/contact-grain-v01.svg",
+          "format": "svg",
+          "width": 512,
+          "height": 512,
+          "transparency": "transparent background"
+        }
+      ],
+      "palette": [
+        "#202428",
+        "#526FCA",
+        "#C4CBE1",
+        "#F0EFE8"
+      ],
+      "editable": [
+        "SVG geometry",
+        "fill",
+        "stroke",
+        "opacity"
+      ],
+      "generationMethod": "seeded dispersion",
+      "generatorVersion": 1,
+      "seed": 23,
+      "parameters": {
+        "count": 192
+      },
+      "variantOf": null,
+      "source": "Bloo project demonstration",
+      "rights": "Original project work",
+      "brandCompatibility": "palette-based prototype",
+      "originality": "distinct mechanism across these demos",
+      "technicalValidation": "construction checked",
+      "reviewStatus": "visual review pending"
+    }
+  ]
+}

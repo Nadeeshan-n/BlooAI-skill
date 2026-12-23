@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bloo Content Engine"
+  short_description: "Plan Bloo content and coordinate production reviews"
+  default_prompt: "Use $bloo-content-engine to plan a six-slide educational carousel for Bloo and identify any missing capabilities."

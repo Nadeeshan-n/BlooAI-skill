@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "id": "demo-release",
+      "name": "Post demo · AI announcement",
+      "caption": "Fictional demonstration. Atlas Preview introduces a layered compute module.",
+      "cards": [
+        {
+          "w": 1080,
+          "h": 1350,
+          "layout": "top",
+          "alignment": "left",
+          "margin": 80,
+          "spacing": 44,
+          "size": 90,
+          "weight": 700,
+          "leading": 1.08,
+          "tracking": -1,
+          "bodySize": 32,
+          "headline": "Meet Atlas Preview",
+          "subhead": "A layered compute module",
+          "body": "A fictional AI hardware announcement.",
+          "label": "BLOO / RELEASE NOTES",
+          "number": "01",
+          "meta": "FICTIONAL DEMONSTRATION",
+          "art": "compute-stack",
+          "x": 0,
+          "y": 0,
+          "scale": 1,
+          "angle": 0,
+          "opacity": 1,
+          "artOn": true,
+          "texture": "none",
+          "seed": 23,
+          "grain": 0.13,
+          "textureScale": 1,
+          "textureAngle": 0,
+          "blend": "normal",
+          "ink": 0,
+          "paper": 1,
+          "accent": 2,
+          "spin": 30,
+          "tilt": 24,
+          "distance": 7,
+          "light": 115,
+          "intensity": 1,
+          "material": "ceramic",
+          "roughness": 0.65,
+          "metalness": 0.1,
+          "alpha": 1,
+          "shadow": true,
+          "id": "release-01",
+          "layers": []
+        }
+      ]
+    }
+  ],
+  "p": 0,
+  "c": 0
+}
