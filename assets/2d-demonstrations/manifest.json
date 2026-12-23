@@ -6,7 +6,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "2d-demo-agents",
       "imageIds": [
-        "AGENTS-01"
+        "agents-01"
       ],
       "name": "planning-network",
       "category": "vector",
@@ -50,7 +50,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "2d-demo-agents",
       "imageIds": [
-        "AGENTS-02"
+        "agents-02"
       ],
       "name": "tool-coupler",
       "category": "vector",
@@ -94,7 +94,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "2d-demo-agents",
       "imageIds": [
-        "AGENTS-03"
+        "agents-03"
       ],
       "name": "feedback-loop",
       "category": "vector",

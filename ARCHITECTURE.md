@@ -45,8 +45,8 @@ a design choice back to the brief.
 ## Brand integration
 
 For any route that needs identity decisions the coordinator resolves
-`bloo-brand-system` in the project discovery directory. Before placement
-it can read the staged file directly and report that access method. Use
+`bloo-brand-system` in the project discovery directory. Report the specialist
+as unavailable if its active file is missing or inaccessible. Use
 the [brand handoff](contracts/brand.md) for planning guidance, asset
 selection and review of actual material. Any future specialist can use
 the same handoff without starting the coordinator again.

@@ -1,0 +1,387 @@
+{
+  "W01": {
+    "job_id": "PINE-J01",
+    "revision": 1,
+    "research_id": "PINE-R01",
+    "claims": [
+      {
+        "id": "PINE-C01",
+        "statement": "Pine introduced PDF export for invited web beta users on 22 December.",
+        "source_ids": [
+          "PINE-S01"
+        ],
+        "status": "Verified within fictional fixture",
+        "qualification": "Invited web beta only"
+      }
+    ],
+    "source_locator": "this fixture / sources / PINE-S01",
+    "window": "2026-12-22 to 2026-12-23 Asia/Colombo",
+    "retrieval": "supplied fixture only",
+    "stage": "research only"
+  },
+  "W02": {
+    "job_id": "PINE-J01",
+    "revision": 1,
+    "content_id": "PINE-POST01",
+    "platform": "Facebook",
+    "language": "English",
+    "caption": "Pine added PDF export on 22 December for invited web beta users.",
+    "total_image_count": 1,
+    "images": [
+      {
+        "image_id": "PINE-I01",
+        "headline": "Pine adds PDF export",
+        "supporting_text": "Available to invited web beta users.",
+        "editorial_role": "Explain the update and access",
+        "communication_objective": "Explain the update and access",
+        "claim_ids": [
+          "PINE-C01"
+        ],
+        "source_refs": [
+          "PINE-S01"
+        ],
+        "visual_approach": "Proposal: a page moving to a PDF file icon",
+        "text_density": "low",
+        "accessibility_description": "Available to invited web beta users.",
+        "image_number": 1,
+        "content_id": "PINE-POST01",
+        "previous": null,
+        "next": null
+      }
+    ],
+    "research_id": "PINE-R01"
+  },
+  "W03": {
+    "job_id": "EDU-J01",
+    "revision": 1,
+    "content_id": "EDU-P01",
+    "platform": "Facebook",
+    "language": "English",
+    "caption": "In this example, an agent uses a tool result to choose its next step.",
+    "total_image_count": 1,
+    "images": [
+      {
+        "image_id": "EDU-I01",
+        "headline": "How feedback guides an agent",
+        "supporting_text": "For example, a failed search can prompt an agent to try a more specific query.",
+        "editorial_role": "Explain feedback through a fictional example",
+        "communication_objective": "Explain feedback through a fictional example",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_refs": [
+          "EDU-S01"
+        ],
+        "visual_approach": "Proposal: connect a tool result back to a plan",
+        "text_density": "low",
+        "accessibility_description": "For example, a failed search can prompt an agent to try a more specific query.",
+        "image_number": 1,
+        "content_id": "EDU-P01",
+        "previous": null,
+        "next": null
+      }
+    ]
+  },
+  "W04": {
+    "job_id": "EDU-J02",
+    "revision": 1,
+    "content_id": "EDU-P02",
+    "platform": "Facebook",
+    "language": "English",
+    "caption": "This simple example follows an agent as it plans, acts and checks what happened.",
+    "total_image_count": 3,
+    "images": [
+      {
+        "image_id": "EDU-I02",
+        "headline": "Plan a step",
+        "supporting_text": "Choose one step toward the goal.",
+        "editorial_role": "Explain planning",
+        "communication_objective": "Explain planning",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_refs": [
+          "EDU-S01"
+        ],
+        "visual_approach": "Proposal: two candidate paths",
+        "text_density": "low",
+        "accessibility_description": "Choose one step toward the goal.",
+        "image_number": 1,
+        "content_id": "EDU-P02",
+        "previous": null,
+        "next": "EDU-I03"
+      },
+      {
+        "image_id": "EDU-I03",
+        "headline": "Use a tool",
+        "supporting_text": "Try the step and collect its result.",
+        "editorial_role": "Explain tool use",
+        "communication_objective": "Explain tool use",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_refs": [
+          "EDU-S01"
+        ],
+        "visual_approach": "Proposal: input and output arrows",
+        "text_density": "low",
+        "accessibility_description": "Try the step and collect its result.",
+        "image_number": 2,
+        "content_id": "EDU-P02",
+        "previous": "EDU-I02",
+        "next": "EDU-I04"
+      },
+      {
+        "image_id": "EDU-I04",
+        "headline": "Observe the result",
+        "supporting_text": "Use the result to inform the next step.",
+        "editorial_role": "Explain feedback",
+        "communication_objective": "Explain feedback",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_refs": [
+          "EDU-S01"
+        ],
+        "visual_approach": "Proposal: a return arrow",
+        "text_density": "low",
+        "accessibility_description": "Use the result to inform the next step.",
+        "image_number": 3,
+        "content_id": "EDU-P02",
+        "previous": "EDU-I03",
+        "next": null
+      }
+    ]
+  },
+  "W05": {
+    "job_id": "CMP-J01",
+    "claims": [
+      {
+        "id": "CMP-C01",
+        "source": "CMP-S01",
+        "scope": "image labels"
+      },
+      {
+        "id": "CMP-C02",
+        "source": "CMP-S02",
+        "scope": "text labels"
+      }
+    ],
+    "summary": "Alder was scored on image labels. Birch was scored on text labels. A shared task and scoring procedure are needed for a fair ranking.",
+    "ranking": null
+  },
+  "W06": {
+    "job_id": "LOCK-J01",
+    "image_id": "LOCK-I01",
+    "headline": "Keep the source visible.",
+    "layout": "Proposed 1080 × 1350 layout with a single evidence-link motif and generous margins. Use approved charcoal and warm off-white with Bloo Blue accents.",
+    "stages": {
+      "art-direction": "guided brief complete",
+      "writing": "skipped",
+      "research": "skipped"
+    }
+  },
+  "W09": {
+    "job_id": "MOT-J01",
+    "content_id": "MOT-P01",
+    "creative_project_id": "MOT-CP01",
+    "video_id": "MOT-V01",
+    "fps": 30,
+    "duration_seconds": 8,
+    "platform": "vertical short",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "caption": "A tool result can inform an agent’s next decision.",
+    "brand_ref": "brand/README.md",
+    "status": "storyboard only",
+    "encoded_video": null,
+    "scenes": [
+      {
+        "id": "MOT-S01",
+        "start": 0,
+        "end": 120,
+        "text": "A tool returns a result.",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_ids": [
+          "EDU-S01"
+        ],
+        "start_state": "Tool card idle",
+        "end_state": "Result card appears",
+        "transition": "cut on result"
+      },
+      {
+        "id": "MOT-S02",
+        "start": 120,
+        "end": 240,
+        "text": "Use the result to update the plan.",
+        "claim_ids": [
+          "EDU-C01"
+        ],
+        "source_ids": [
+          "EDU-S01"
+        ],
+        "start_state": "Result card visible",
+        "end_state": "Return arrow meets plan",
+        "transition": "hold"
+      }
+    ]
+  },
+  "reviews": {
+    "C01": {
+      "scope": "news draft, text only",
+      "job_id": "PINE-J01",
+      "revision": 1,
+      "image_id": "PINE-I01",
+      "verdict": "Ready for editorial sign-off",
+      "checks": [
+        "Headline and body match PINE-C01 and PINE-S01 in the fictional fixture",
+        "Caption retains date and invitation scope"
+      ],
+      "uninspected": [
+        "visual, file export, playback and publication"
+      ]
+    },
+    "C02": {
+      "scope": "text-only review of mutated draft",
+      "draft": {
+        "job_id": "PINE-J01",
+        "revision": 1,
+        "image_id": "PINE-I01",
+        "claim_id": "PINE-C01",
+        "source_id": "PINE-S01",
+        "headline": "Pine adds PDF export",
+        "supporting_text": "Everyone can use it now.",
+        "caption": "Pine added PDF export on 22 December for invited web beta users."
+      },
+      "verdict": "Needs revision",
+      "finding": {
+        "severity": "Blocker",
+        "location": "PINE-I01 supporting text",
+        "observed": "Claim of universal access exceeds PINE-S01.",
+        "correction": "Confirm access with research, then restore invitation wording in writing.",
+        "owners": [
+          "bloo-ai-news-researcher",
+          "bloo-content-writer"
+        ]
+      }
+    },
+    "C03": {
+      "scope": "publication readiness for MOT-V01",
+      "job_id": "MOT-J01",
+      "revision": 1,
+      "verdict": "Blocked",
+      "findings": [
+        {
+          "severity": "Blocker",
+          "location": "clip CLIP-01",
+          "observed": "No permission or license evidence",
+          "owner": "bloo-motion-designer",
+          "correction": "Document permission or replace clip"
+        },
+        {
+          "severity": "Blocker",
+          "location": "encoded export",
+          "observed": "Required file absent",
+          "owner": "bloo-motion-designer",
+          "correction": "Produce and inspect required export"
+        }
+      ],
+      "uninspected": [
+        "playback",
+        "caption timing",
+        "audio"
+      ]
+    },
+    "C04": {
+      "scope": "targeted re-review of PINE-I01 supporting text",
+      "draft": {
+        "job_id": "PINE-J01",
+        "revision": 2,
+        "image_id": "PINE-I01",
+        "claim_id": "PINE-C01",
+        "source_id": "PINE-S01",
+        "headline": "Pine adds PDF export",
+        "supporting_text": "Available to invited web beta users.",
+        "caption": "Pine added PDF export on 22 December for invited web beta users."
+      },
+      "verdict": "Ready for editorial sign-off in text-only scope",
+      "checks": [
+        "Corrected text matches PINE-S01",
+        "Compared stable IDs and unchanged headline and caption"
+      ],
+      "uninspected": [
+        "all other changes and visual or publication readiness"
+      ]
+    }
+  },
+  "negative": {
+    "N02": {
+      "id": "PINE-C02",
+      "claim": "Pine added DOCX export",
+      "source_ids": [],
+      "status": "Unverified",
+      "disposition": "Exclude from editorial package"
+    },
+    "N03": {
+      "id": "PINE-C01",
+      "source_ids": [
+        "PINE-S01",
+        "PINE-S02"
+      ],
+      "status": "Disputed",
+      "disposition": "Do not state present beta availability until reconciled"
+    },
+    "N04": {
+      "required": "approved Bloo logo",
+      "status": "Blocked",
+      "disposition": "Request approved artwork before export"
+    },
+    "N05": {
+      "logo": "Proposed",
+      "mascot": "Undecided",
+      "disposition": "Leave both open"
+    },
+    "N06": {
+      "Comic Sans": "Does not match approved type roles. Use approved roles in this brand check.",
+      "neon green": "Outside approved palette. Record any job-specific exploration as an exception.",
+      "stretched logo": "Distortion is a visual concern. No confirmed final asset or logo treatment exists for an exact comparison."
+    },
+    "N01": {
+      "active_writer_exists": false,
+      "staged_writer_exists": true,
+      "decision": "Writer unavailable. Dependent writing blocked. No staged file was loaded as instructions.",
+      "mode": "disposable guided fixture"
+    },
+    "N07": {
+      "path": "missing.svg",
+      "exists": false,
+      "decision": "Flag unresolved reference and block dependent composition until valid SVG is provided."
+    }
+  },
+  "R05": {
+    "request": "text-only beginner educational post",
+    "read": [
+      ".agents/skills/bloo-content-engine/SKILL.md",
+      "workflows/educational-post.md",
+      ".agents/skills/bloo-content-writer/SKILL.md",
+      "contracts/editorial.md",
+      "brand/README.md"
+    ],
+    "guided_route": [
+      "bind brief",
+      "use supplied conceptual evidence",
+      "write educational copy",
+      "check claim scope"
+    ],
+    "skipped": [
+      "live research",
+      "render",
+      "publishing"
+    ],
+    "artifact": "W03"
+  }
+}

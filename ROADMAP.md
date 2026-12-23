@@ -8,7 +8,7 @@ brand record or handoff conventions.
 
 **Complete.** Repository initialized locally. Project instructions, brand
 decisions, open questions, architecture, resource directories and manual
-[checks](tests/README.md) are in place. No production skills are active.
+[checks](tests/README.md) were established during Phase 1.
 
 ## Phase 2 — Master skill
 
@@ -46,7 +46,7 @@ disagreement and a missing source cannot produce a verified claim.
 
 ## Phase 4 — Strategy and writing
 
-The staged writer supports evidence-linked copy and adaptive image
+The writer supports evidence-linked copy and adaptive image
 segmentation. See the [writer evaluations](tests/bloo-content-writer.md).
 Pilot the full handoff with actual research, an audience brief and review.
 
@@ -59,7 +59,7 @@ Explore visual options separately from approved assets. After the relevant
 choices are made, add creative direction, a reusable 2D layout and one
 social post workflow. Extend it to educational carousels.
 
-Specialist 04 adds staged art direction and a [local studio](templates/art-director/README.md)
+Specialist 04 adds art direction and a [local studio](templates/art-director/README.md)
 for editable concepts. Validate browser exports and skill discovery before
 using the prototype in production. Final composition stays in this phase.
 

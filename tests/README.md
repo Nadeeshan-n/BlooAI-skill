@@ -12,7 +12,7 @@ These checks are manual and need no packages.
    Check every color code and typeface role. Confirm the logo and mascot
    appear only as unapproved concepts in [open decisions](../brand/open-decisions.md).
 4. Locate `bloo-content-engine` and `bloo-brand-system` under `.agents/skills/`
-   or, before installation, `pending/skills/`. Keep one source copy of each.
+   and treat `pending/skills/` as an inactive recovery backup.
    Confirm the folder name matches the front matter, all relative links
    resolve and the six route guides are present.
 5. Verify [project setup](../README.md#start-in-codex) and run the
@@ -38,3 +38,11 @@ internal hyphens and up to 64 characters, a meaningful description of
 With the official reference CLI available, run
 `skills-ref validate .agents/skills/bloo-content-engine` and
 `skills-ref validate .agents/skills/bloo-brand-system` after placement. The CLI is optional for running the coordinator.
+## Demonstration asset references
+
+From the repository root, run `python assets/sync-demo-manifests.py` to
+check exact card IDs, duplicate identifiers, orphaned references and asset
+paths. Use `python assets/sync-demo-manifests.py --write` to regenerate
+unambiguous manifest card casing from the saved post demo packages.
+The SVG and OBJ generators write geometry only. The video and hardware
+manifest references belong to standalone demonstration scopes.

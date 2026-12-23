@@ -1,0 +1,112 @@
+{
+  "skills": {
+    "bloo-2d-graphics": true,
+    "bloo-3d-graphics": true,
+    "bloo-ai-news-researcher": true,
+    "bloo-art-director": true,
+    "bloo-brand-system": true,
+    "bloo-content-engine": true,
+    "bloo-content-reviewer": true,
+    "bloo-content-writer": true,
+    "bloo-motion-designer": true,
+    "bloo-post-designer": true
+  },
+  "routes": [
+    "bloo-2d-graphics",
+    "bloo-3d-graphics",
+    "bloo-ai-news-researcher",
+    "bloo-art-director",
+    "bloo-brand-system",
+    "bloo-content-reviewer",
+    "bloo-content-writer",
+    "bloo-motion-designer",
+    "bloo-post-designer"
+  ],
+  "links": {
+    "checked": 219,
+    "missing": [],
+    "anchorsTested": false
+  },
+  "jsonParsed": [
+    "assets/2d-demonstrations/manifest.json",
+    "assets/3d-demonstrations/manifest.json",
+    "templates/art-director/demo-agents.json",
+    "templates/art-director/demo-comparison.json",
+    "templates/art-director/demo-release.json",
+    "templates/art-director/motion-examples/agent-feedback.json",
+    "templates/art-director/motion-examples/model-comparison.json",
+    "templates/art-director/motion-examples/tech-desk.json"
+  ],
+  "svgParsed": [
+    "assets/2d-demonstrations/agents/feedback-loop-v01.svg",
+    "assets/2d-demonstrations/agents/planning-network-v01.svg",
+    "assets/2d-demonstrations/agents/tool-coupler-v01.svg",
+    "assets/2d-demonstrations/hardware/architecture-layers-v01.svg",
+    "assets/2d-demonstrations/hardware/contact-grain-v01.svg",
+    "assets/2d-demonstrations/hardware/parallel-bus-v01.svg",
+    "assets/2d-demonstrations/hardware/processor-die-v01.svg",
+    "assets/2d-demonstrations/video/keyframe-window-v01.svg",
+    "assets/2d-demonstrations/video/shape-morph-v01.svg",
+    "assets/2d-demonstrations/video/time-easing-v01.svg",
+    "assets/3d-demonstrations/agents/branching-plan-v01.svg",
+    "assets/3d-demonstrations/agents/return-loop-v01.svg",
+    "assets/3d-demonstrations/agents/tool-coupler-v01.svg",
+    "assets/3d-demonstrations/hardware/compute-stack-v01.svg",
+    "assets/3d-demonstrations/hardware/parallel-backplane-v01.svg",
+    "assets/3d-demonstrations/hardware/processor-die-v01.svg",
+    "assets/3d-demonstrations/video/frame-gate-v01.svg",
+    "assets/3d-demonstrations/video/morph-ribbon-v01.svg",
+    "assets/3d-demonstrations/video/timeline-steps-v01.svg",
+    "templates/art-director/examples/ED-01.svg",
+    "templates/art-director/examples/HW-01.svg",
+    "templates/art-director/examples/VD-01.svg",
+    "templates/art-director/examples/VD-02.svg"
+  ],
+  "jsSyntax": {
+    "assets/2d-demonstrations/generate.mjs": 0,
+    "assets/3d-demonstrations/generate.mjs": 0,
+    "templates/art-director/meshes.js": 0,
+    "templates/art-director/motion.js": 0,
+    "templates/art-director/post-design.js": 0
+  },
+  "2d": {
+    "exit": 0,
+    "generated": 10,
+    "matchesTracked": 10
+  },
+  "3d": {
+    "exit": 0,
+    "generated": 18,
+    "matchesTracked": 18
+  },
+  "syntheticMp4": {
+    "encodeExit": 0,
+    "probeExit": 0,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 160,
+        "height": 90,
+        "r_frame_rate": "30/1"
+      }
+    ],
+    "scope": "Synthetic color source only"
+  },
+  "git": {
+    "head": "1810d62",
+    "status": [
+      "## main",
+      "?? pending/"
+    ],
+    "diffStat": ""
+  },
+  "runtime": {
+    "nativeDiscovery": "not observed",
+    "explicit": "not run",
+    "automatic": "not run",
+    "specialistDispatch": "not run",
+    "browser": "not run; Playwright unavailable from project",
+    "review": "static inspection only",
+    "applicationMp4": "not run"
+  }
+}

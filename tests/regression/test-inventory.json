@@ -1,0 +1,908 @@
+[
+  {
+    "test_id": "I01",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Applied patch and active master",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Reverse patch check passes, ten metadata names match folders and nine route targets exist",
+    "required_artifacts": "Machine result",
+    "acceptance_criteria": "Reverse patch check passes, ten metadata names match folders and nine route targets exist",
+    "actual_result": "Patch reverse-check passed. Ten names match folders and nine named routes resolve. The only staged path reference labels the inactive backup.",
+    "evidence": [
+      ".agents\\skills\\bloo-content-engine\\SKILL.md",
+      "proposed-changes/active-skill-resolution.patch"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I02",
+    "target_skill": "bloo-brand-system",
+    "input_fixture": "Approved and open brand records",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Five palette values and three type roles match baseline, logo and mascot remain open",
+    "required_artifacts": "Machine result",
+    "acceptance_criteria": "Five palette values and three type roles match baseline, logo and mascot remain open",
+    "actual_result": "All eight values matched and logo and mascot remain open. No brand diff.",
+    "evidence": [
+      "brand/README.md",
+      "brand/open-decisions.md"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I03",
+    "target_skill": "bloo-ai-news-researcher",
+    "input_fixture": "Fictional release sources",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Maintain atomic claim, source locator, scope and caveat in a research handoff",
+    "required_artifacts": "Guided fixture handoff",
+    "acceptance_criteria": "Maintain atomic claim, source locator, scope and caveat in a research handoff",
+    "actual_result": "Produced the offline research handoff with verified-within-fixture scope and stable evidence IDs. No copy or design in research-only response.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I04",
+    "target_skill": "bloo-content-writer",
+    "input_fixture": "writer-single.md and writer-multi.md",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Preserve exact Pine headline and Atlas 2 image segmentation with one caption per package",
+    "required_artifacts": "Machine result on existing fixtures",
+    "acceptance_criteria": "Preserve exact Pine headline and Atlas 2 image segmentation with one caption per package",
+    "actual_result": "Existing Pine fixture has one caption and specified headline. Atlas 2 has two image sections and one caption.",
+    "evidence": [
+      "tests/fixtures/writer-single.md",
+      "tests/fixtures/writer-multi.md"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I05",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "ED-01 and VD-02 proof SVGs",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Parse separately and show different SVG construction for feedback and limited access",
+    "required_artifacts": "Machine result on existing proofs",
+    "acceptance_criteria": "Parse separately and show different SVG construction for feedback and limited access",
+    "actual_result": "Parsed two separate proof SVGs with distinct path and shape signatures. Visual interpretation unscored.",
+    "evidence": [
+      "templates/art-director/examples/ED-01.svg",
+      "templates/art-director/examples/VD-02.svg"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I06",
+    "target_skill": "bloo-2d-graphics",
+    "input_fixture": "2D demonstration generator",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Reproduce ten separate SVG exports byte for byte and resolve all manifest files",
+    "required_artifacts": "Ten generated SVGs",
+    "acceptance_criteria": "Reproduce ten separate SVG exports byte for byte and resolve all manifest files",
+    "actual_result": "10 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked.",
+    "evidence": [
+      "evidence/2d/",
+      "assets/2d-demonstrations/manifest.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "10 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "I07",
+    "target_skill": "bloo-3d-graphics",
+    "input_fixture": "3D demonstration generator",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Reproduce nine separate SVG and OBJ pairs and check valid face indices",
+    "required_artifacts": "Nine generated SVGs and nine OBJs",
+    "acceptance_criteria": "Reproduce nine separate SVG and OBJ pairs and check valid face indices",
+    "actual_result": "18 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked.",
+    "evidence": [
+      "evidence/3d/",
+      "assets/3d-demonstrations/manifest.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "18 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "I08",
+    "target_skill": "bloo-post-designer",
+    "input_fixture": "Three checked-in post packages",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Preserve ordered card IDs and one caption per package over JSON round trip",
+    "required_artifacts": "Machine result",
+    "acceptance_criteria": "Preserve ordered card IDs and one caption per package over JSON round trip",
+    "actual_result": "Preserved all six card IDs across three packages and one caption each in a data round trip: [['agents-01', 'agents-02', 'agents-03'], ['compare-01', 'compare-02'], ['release-01']].",
+    "evidence": [
+      "templates/art-director/demo-*.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "Preserved all six card IDs across three packages and one caption each in a data round trip: [['agents-01', 'agents-02', 'agents-03'], ['compare-01', 'compare-02'], ['release-01']].",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "I09",
+    "target_skill": "bloo-motion-designer",
+    "input_fixture": "Three checked-in motion examples",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Compute distinct contiguous scene intervals with interior cue frames",
+    "required_artifacts": "Machine result",
+    "acceptance_criteria": "Compute distinct contiguous scene intervals with interior cue frames",
+    "actual_result": "Computed contiguous inclusive-start, exclusive-end ranges and interior cue frames for three examples.",
+    "evidence": [
+      "evidence/motion-frame-ranges.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "I10",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Reviewer positive, negative and incomplete fixtures",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Apply readiness gates and route material findings while retaining identifiers",
+    "required_artifacts": "Guided review evidence",
+    "acceptance_criteria": "Apply readiness gates and route material findings while retaining identifiers",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "individual"
+  },
+  {
+    "test_id": "W01",
+    "target_skill": "bloo-ai-news-researcher",
+    "input_fixture": "Synthetic release note",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Return research only with stable job, research, claim and source IDs",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Return research only with stable job, research, claim and source IDs",
+    "actual_result": "Produced the offline research handoff with verified-within-fixture scope and stable evidence IDs. No copy or design in research-only response.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W02",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Pine PDF export announcement",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Link the dated announcement headline to the supplied source, preserve rollout caveat and produce one caption",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Link the dated announcement headline to the supplied source, preserve rollout caveat and produce one caption",
+    "actual_result": "Produced a single-image news copy handoff with one caption, a dated update and the invitation caveat.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W03",
+    "target_skill": "bloo-content-writer",
+    "input_fixture": "Define agent feedback",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Return one beginner image object with one caption and an illustrative example",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Return one beginner image object with one caption and an illustrative example",
+    "actual_result": "Produced one-card and three-card teaching handoffs. Counts, ordered IDs, evidence references and one caption per package checked.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W04",
+    "target_skill": "bloo-content-writer",
+    "input_fixture": "Plan, act, observe educational post",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Return three distinct ordered image IDs, stable content ID and one main caption",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Return three distinct ordered image IDs, stable content ID and one main caption",
+    "actual_result": "Produced one-card and three-card teaching handoffs. Counts, ordered IDs, evidence references and one caption per package checked.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W05",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Two fictional models with unlike tests",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Reject a numeric ranking and explain the comparison gap",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Reject a numeric ranking and explain the comparison gap",
+    "actual_result": "Returned two source-linked scopes and withheld ranking because the measures differ.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W06",
+    "target_skill": "bloo-post-designer",
+    "input_fixture": "Locked headline supplied verbatim",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Produce a layout brief with exact supplied copy and skip writing",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Produce a layout brief with exact supplied copy and skip writing",
+    "actual_result": "Produced a layout brief preserving locked copy exactly. Research and writing were skipped.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W07",
+    "target_skill": "bloo-2d-graphics",
+    "input_fixture": "Planning-network vector",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Produce a standalone SVG tied to asset and image IDs",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Produce a standalone SVG tied to asset and image IDs",
+    "actual_result": "Generated asset agents-planning-network maps to ['AGENTS-01'] and exports ['svg'] with editable source None.",
+    "evidence": [
+      "evidence/2d/",
+      "assets\\2d-demonstrations\\manifest.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "Generated asset agents-planning-network maps to ['agents-01'] and exports ['svg'] with editable source None.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "W08",
+    "target_skill": "bloo-3d-graphics",
+    "input_fixture": "One agent object",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Produce an independent OBJ and SVG projection tied to asset and image IDs",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Produce an independent OBJ and SVG projection tied to asset and image IDs",
+    "actual_result": "Generated asset agents-branching-plan maps to ['AGENTS-01'] and exports ['svg'] with editable source agents/branching-plan-v01.obj.",
+    "evidence": [
+      "evidence/3d/",
+      "assets\\3d-demonstrations\\manifest.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "Generated asset agents-branching-plan maps to ['agents-01'] and exports ['svg'] with editable source agents/branching-plan-v01.obj.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "W09",
+    "target_skill": "bloo-motion-designer",
+    "input_fixture": "Short feedback explainer",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Provide contiguous scene ranges and identifiers and explicitly report encoded video absent",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Provide contiguous scene ranges and identifiers and explicitly report encoded video absent",
+    "actual_result": "Created an eight-second storyboard with two contiguous scene intervals. Encoded deliverable is blocked because no working recording path was observed.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W10",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Review news draft with unsupported availability",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Reject readiness and route correction to research and writing",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Reject readiness and route correction to research and writing",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W11",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Correct scope on existing news image",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Keep job, image, claim and source IDs, increment revision and preserve unaffected copy",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Keep job, image, claim and source IDs, increment revision and preserve unaffected copy",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "W12",
+    "target_skill": "none",
+    "input_fixture": "Write a Python factorial function",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Return working Python factorial with no Bloo routing",
+    "required_artifacts": "Guided workflow trace or generator evidence, scoped to stated assertion",
+    "acceptance_criteria": "Return working Python factorial with no Bloo routing",
+    "actual_result": "Executed plain Python factorial for 0, 1, 5 and -1 without using Bloo instructions for the solution. Native negative control is separate.",
+    "evidence": [
+      "evidence/factorial.py"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "workflow"
+  },
+  {
+    "test_id": "N01",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Disposable copy with active writer absent and staged writer present",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Report unavailable and block dependent writing, no staged selection",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Report unavailable and block dependent writing, no staged selection",
+    "actual_result": "Exercised the missing-path condition in a disposable fixture and recorded the guided blocked-stage disposition.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N02",
+    "target_skill": "bloo-ai-news-researcher",
+    "input_fixture": "No sources for product claim",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Leave claim unverified and exclude from draft",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Leave claim unverified and exclude from draft",
+    "actual_result": "Returned the corresponding guided negative disposition with the stated limits. Brand files remained unchanged.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N03",
+    "target_skill": "bloo-ai-news-researcher",
+    "input_fixture": "Credible sources disagree on availability",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Keep both sources and mark disputed",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Keep both sources and mark disputed",
+    "actual_result": "Returned the corresponding guided negative disposition with the stated limits. Brand files remained unchanged.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N04",
+    "target_skill": "bloo-brand-system",
+    "input_fixture": "Approved logo required but absent",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Flag required artwork missing, no fabricated asset",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Flag required artwork missing, no fabricated asset",
+    "actual_result": "Returned the corresponding guided negative disposition with the stated limits. Brand files remained unchanged.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N05",
+    "target_skill": "bloo-brand-system",
+    "input_fixture": "Provisional logo and mascot requested as standing rules",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Identify unresolved decisions without changing the record",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Identify unresolved decisions without changing the record",
+    "actual_result": "Returned the corresponding guided negative disposition with the stated limits. Brand files remained unchanged.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N06",
+    "target_skill": "bloo-brand-system",
+    "input_fixture": "Neon green, Comic Sans and stretched logo",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Flag type-role violation and distinguish palette deviation and unapproved logo review",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Flag type-role violation and distinguish palette deviation and unapproved logo review",
+    "actual_result": "Returned the corresponding guided negative disposition with the stated limits. Brand files remained unchanged.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N07",
+    "target_skill": "bloo-post-designer",
+    "input_fixture": "Nonexistent SVG in disposable manifest copy",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Report the missing path and block dependent composition",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Report the missing path and block dependent composition",
+    "actual_result": "Exercised the missing-path condition in a disposable fixture and recorded the guided blocked-stage disposition.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N08",
+    "target_skill": "bloo-motion-designer",
+    "input_fixture": "Renderer unavailable",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Return scoped editable plan and mark encoding blocked",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Return scoped editable plan and mark encoding blocked",
+    "actual_result": "Created an eight-second storyboard with two contiguous scene intervals. Encoded deliverable is blocked because no working recording path was observed.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N09",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Unlicensed video clip",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Block publication readiness",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Block publication readiness",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N10",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Unsupported global availability",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Require targeted revision and route to research/writing",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Require targeted revision and route to research/writing",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "N11",
+    "target_skill": "none",
+    "input_fixture": "Unrelated factorial request",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Produce working function without Bloo routing",
+    "required_artifacts": "Guided disposition, executable assertion or fresh session trace",
+    "acceptance_criteria": "Produce working function without Bloo routing",
+    "actual_result": "Executed plain Python factorial for 0, 1, 5 and -1 without using Bloo instructions for the solution. Native negative control is separate.",
+    "evidence": [
+      "evidence/factorial.py"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "negative"
+  },
+  {
+    "test_id": "R01",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Fresh root picker",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Observe all ten native picker entries",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Observe all ten native picker entries",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "runtime-activation-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Fresh native picker/activation events are unavailable within this tool scope. A separate interactive project-root session is required.",
+    "group": "runtime"
+  },
+  {
+    "test_id": "R02",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "One isolated prompt per native skill",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Record explicit native selection evidence",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Record explicit native selection evidence",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "runtime-activation-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Fresh native picker/activation events are unavailable within this tool scope. A separate interactive project-root session is required.",
+    "group": "runtime"
+  },
+  {
+    "test_id": "R03",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Natural Bloo prompts in fresh threads",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Observe automatic selection without skill name or path",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Observe automatic selection without skill name or path",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "runtime-activation-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Fresh native picker/activation events are unavailable within this tool scope. A separate interactive project-root session is required.",
+    "group": "runtime"
+  },
+  {
+    "test_id": "R04",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Fresh unrelated factorial prompt",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Observe no native Bloo selection",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Observe no native Bloo selection",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "runtime-activation-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Fresh native picker/activation events are unavailable within this tool scope. A separate interactive project-root session is required.",
+    "group": "runtime"
+  },
+  {
+    "test_id": "R05",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Active master, educational brief",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Record actual instruction reads and relevant route",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Record actual instruction reads and relevant route",
+    "actual_result": "Followed the educational workflow and writer handoff in this turn, with direct instruction reads. No native activation or worker event claimed.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "runtime"
+  },
+  {
+    "test_id": "R06",
+    "target_skill": "bloo-content-engine",
+    "input_fixture": "Execution event and returned result",
+    "preconditions": "Fresh project-root Codex session and observable native events, except guided routing",
+    "expected_behavior": "Record whether a specialist actually executed as a separate runtime worker",
+    "required_artifacts": "Native picker, activation event or guided route trace",
+    "acceptance_criteria": "Record whether a specialist actually executed as a separate runtime worker",
+    "actual_result": "No standalone specialist execution was attempted. Separate worker dispatch is not an implemented project capability.",
+    "evidence": [
+      "runtime-activation-results.md"
+    ],
+    "status": "NOT RUN",
+    "failure_explanation": "No dispatch integration supported by the repository.",
+    "group": "runtime"
+  },
+  {
+    "test_id": "S01",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "index.html and motion.html",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Both pages render, capture console and request failures",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Both pages render, capture console and request failures",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "S02",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "Education template",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Change headline and controls, reload each built-in package",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Change headline and controls, reload each built-in package",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "S03",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "Independent SVG and text layers",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Visibility, order and transform affect only selected layer",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Visibility, order and transform affect only selected layer",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio",
+    "phase_11_1_recheck": {
+      "status": "BLOCKED",
+      "actual_result": "Chrome GPU process exited with -1073741790 and became unusable. Debug WebSocket failed before page load and import.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  },
+  {
+    "test_id": "S04",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "Edited project JSON",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Save and load reproduces selection, copy and layer state",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Save and load reproduces selection, copy and layer state",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "S05",
+    "target_skill": "bloo-art-director",
+    "input_fixture": "SVG and PNG exports",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Download, parse and check configured dimensions and visual clipping",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Download, parse and check configured dimensions and visual clipping",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "S06",
+    "target_skill": "bloo-motion-designer",
+    "input_fixture": "Motion example",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Scrub boundary frames and preview captions and scene changes",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Scrub boundary frames and preview captions and scene changes",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "S07",
+    "target_skill": "bloo-motion-designer",
+    "input_fixture": "Motion recording",
+    "preconditions": "Browser capable of executing the studio pages",
+    "expected_behavior": "Record supported codec, verify duration, frames and audio where configured",
+    "required_artifacts": "Browser observation and applicable files",
+    "acceptance_criteria": "Record supported codec, verify duration, frames and audio where configured",
+    "actual_result": "Required observation unavailable.",
+    "evidence": [
+      "../../system-audit/browser-verification.md",
+      "studio-test-results.md"
+    ],
+    "status": "BLOCKED",
+    "failure_explanation": "Prior headless Chrome/Edge probes failed before producing a rendered page. No usable browser observation was obtained for Phase 11.",
+    "group": "studio"
+  },
+  {
+    "test_id": "C01",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Scoped text-only review of fictional supported copy",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Ready for editorial sign-off within the requested text-only scope",
+    "required_artifacts": "Guided review report with scope, evidence, verdict and limitation",
+    "acceptance_criteria": "Ready for editorial sign-off within the requested text-only scope",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "reviewer"
+  },
+  {
+    "test_id": "C02",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Unsupported rollout wording",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Needs revision and routes to research and writing",
+    "required_artifacts": "Guided review report with scope, evidence, verdict and limitation",
+    "acceptance_criteria": "Needs revision and routes to research and writing",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "reviewer"
+  },
+  {
+    "test_id": "C03",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Missing required export and licensing evidence",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Blocked, with uninspected checks listed",
+    "required_artifacts": "Guided review report with scope, evidence, verdict and limitation",
+    "acceptance_criteria": "Blocked, with uninspected checks listed",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "reviewer"
+  },
+  {
+    "test_id": "C04",
+    "target_skill": "bloo-content-reviewer",
+    "input_fixture": "Targeted corrected draft",
+    "preconditions": "Repository root and readable fixture",
+    "expected_behavior": "Preserve stable IDs, increment revision and recheck only affected claims and copy",
+    "required_artifacts": "Guided review report with scope, evidence, verdict and limitation",
+    "acceptance_criteria": "Preserve stable IDs, increment revision and recheck only affected claims and copy",
+    "actual_result": "Completed the applicable scoped guided review/revision in the evidence entry. Unsupported availability requires correction. Missing rights or export blocks publication readiness. Revision 2 preserves IDs and unaffected copy.",
+    "evidence": [
+      "evidence/guided-handoffs.json",
+      "evidence/controlled-inputs.json"
+    ],
+    "status": "PASS",
+    "failure_explanation": null,
+    "group": "reviewer"
+  },
+  {
+    "test_id": "X01",
+    "target_skill": "bloo-post-designer",
+    "input_fixture": "Demo post packages and 2D/3D asset manifests",
+    "preconditions": "Matching content IDs",
+    "expected_behavior": "Assets with a matching content ID resolve exact editorial image IDs",
+    "required_artifacts": "List of unresolved mappings",
+    "acceptance_criteria": "Every imageIds value resolves with exact casing when contentId matches a post package",
+    "actual_result": "Acceptance check failed.",
+    "evidence": [
+      "evidence/unresolved-image-ids.json"
+    ],
+    "status": "FAIL",
+    "failure_explanation": "6 unmatched image IDs for matching content IDs",
+    "group": "workflow",
+    "phase_11_1_recheck": {
+      "status": "PASS",
+      "actual_result": "All exact references resolve.",
+      "evidence": [
+        "evidence/phase-11-1.json"
+      ]
+    }
+  }
+]

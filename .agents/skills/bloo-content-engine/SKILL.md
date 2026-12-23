@@ -8,6 +8,10 @@ description: Coordinate Bloo content briefs, workflow selection, production, qua
 Coordinate only the requested work. Resolve links from this folder. The
 project root is three levels up. For a simple lookup, answer directly.
 
+Resolve active Bloo skills only from the project’s `.agents/skills/`.
+If an active skill is missing or inaccessible, report it as unavailable
+and block dependent stages. `pending/skills/` is an inactive recovery backup.
+
 ## 1. Capture the brief
 
 Read the [confirmed brand](../../../brand/README.md) and relevant entries in
@@ -44,11 +48,8 @@ the material question. Never force a format the user didn't request.
 
 For all six routes, use `bloo-brand-system` when the brief needs a brand
 choice, asset selection, conflict resolution or consistency review. Check
-`.agents/skills/bloo-brand-system/SKILL.md` from the project root first.
-If absent, check `pending/skills/bloo-brand-system/SKILL.md` for direct
-project use. Verify the name and read the instructions before reporting
-use. Label a staged file as direct use, never automatic discovery.
-Do not silently switch versions if an installed copy is inaccessible.
+`.agents/skills/bloo-brand-system/SKILL.md` from the project root. Verify the
+name and read the instructions before reporting use.
 
 Use the [brand handoff](../../../contracts/brand.md) before dependent work
 and again for supplied or produced artifacts as needed. For plans use
@@ -82,8 +83,7 @@ production and publishing decisions separate. No recursive routing.
 
 For authorized news discovery, launch checks, technical claims or benchmarks,
 resolve the named provider at the project path
-`.agents/skills/bloo-ai-news-researcher/SKILL.md`. If absent, check
-`pending/skills/bloo-ai-news-researcher/SKILL.md` and label direct use.
+`.agents/skills/bloo-ai-news-researcher/SKILL.md`.
 Read its instructions before claiming execution. Use the
 [research handoff](../../../contracts/research.md) and reuse job, revision,
 claim IDs, audience and window across related formats. Plan-only requests
@@ -95,9 +95,7 @@ inform briefs while writing or design providers remain unavailable.
 ## Route editorial production
 
 When writing is requested and not locked, resolve
-`.agents/skills/bloo-content-writer/SKILL.md` first, then the equivalent
-`pending/skills/` path only if absent. Verify access and label staged use
-accurately. Pass the original job, research and brand guidance to the
+`.agents/skills/bloo-content-writer/SKILL.md`. Verify access before use. Pass the original job, research and brand guidance to the
 writer through the [editorial package contract](../../../contracts/editorial.md).
 For image copy require the format decision before drafting. Keep plain
 text and script requests in their requested formats. Preserve planning-only
@@ -112,8 +110,7 @@ distinguish copy and briefs from rendered images.
 ## Route art direction
 
 When visual direction or an editable prototype is requested, resolve
-`.agents/skills/bloo-art-director/SKILL.md` first. If absent, check
-`pending/skills/bloo-art-director/SKILL.md` and report staged direct use.
+`.agents/skills/bloo-art-director/SKILL.md`.
 Pass the editorial package, locked copy, brand handoff and relevant history.
 Use the [art direction handoff](../../../contracts/art-direction.md) to
 retain image IDs, concept decisions, editable parameters and real outputs.
@@ -124,16 +121,14 @@ to a suitable provider when available and record unmet capabilities.
 ## Route individual 2D graphics
 
 For authorized 2D asset production, resolve
-`.agents/skills/bloo-2d-graphics/SKILL.md` and check the matching
-`pending/skills/` path if absent. Supply the specified image objectives and
+`.agents/skills/bloo-2d-graphics/SKILL.md`. Supply the specified image objectives and
 art direction. Require each asset and variant in its own file and inspect
 its [manifest](../../../contracts/2d-assets.md). Preserve image and content
 IDs and pass discrete files to studio or downstream design. Report gaps.
 
 ## Route individual 3D graphics
 
-For authorized object production resolve `.agents/skills/bloo-3d-graphics/SKILL.md`
-first, then the matching staged path if absent. Pass the art direction and
+For authorized object production resolve `.agents/skills/bloo-3d-graphics/SKILL.md`. Pass the art direction and
 one brief per independently reusable object. Require individual production
 files and the [shared manifest](../../../contracts/2d-assets.md). Preserve
 source models and distinguish flat imports from editable 3D configurations.
@@ -143,7 +138,7 @@ to the studio or future post and motion design.
 ## Route final post composition
 
 When editable or exported social images are requested, resolve
-`.agents/skills/bloo-post-designer/SKILL.md` first, then the staged path.
+`.agents/skills/bloo-post-designer/SKILL.md`.
 Pass the editorial package, approved art direction and existing individual
 assets. Use the [post design handoff](../../../contracts/post-design.md).
 Preserve image IDs and one caption. Distinguish editable source from
@@ -151,8 +146,7 @@ actual per-image exports. Route missing inputs back to their providers.
 
 ## Route motion production
 
-For authorized motion work use `.agents/skills/bloo-motion-designer/SKILL.md`
-or the corresponding staged file if absent. Pass the verified editorial and
+For authorized motion work use `.agents/skills/bloo-motion-designer/SKILL.md`. Pass the verified editorial and
 art direction packages and independent assets. Follow the
 [motion handoff](../../../contracts/motion.md). Distinguish storyboards,
 editable timelines and encoded videos. Report unresolved rights, font,

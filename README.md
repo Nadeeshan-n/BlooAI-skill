@@ -9,67 +9,49 @@ The coordinator routes six content workflows. Its first specialist,
 `bloo-brand-system`, applies the shared brand record to briefs, assets
 and reviews. Both are instruction-based and need no added runtime packages.
 The AI news researcher provides discovery, verification and a
-[research handoff](contracts/research.md). The writer creates [editorial packages](contracts/editorial.md). Design specialists are planned.
+[research handoff](contracts/research.md). The writer creates [editorial packages](contracts/editorial.md). See the project map for the design tools.
 
 ## Start in Codex
 
-From the project root, use either prompt while the skills are staged.
+From the project root, use either prompt.
 
-> Follow pending/skills/bloo-content-engine/SKILL.md. Plan a five-slide
+> $bloo-content-engine Plan a five-slide
 > educational carousel for students about AI prompts. Use the brand
 > specialist for guidance and report any missing capabilities.
 
-> Follow pending/skills/bloo-brand-system/SKILL.md. Check a graphic that
+> $bloo-brand-system Check a graphic that
 > claims Arial is Bloo's primary typeface and requires a final logo.
 > Give the available correction and identify any unresolved checks.
 
-### Local installation
+### Active skills and recovery
 
-Codex discovers repository skills under `.agents/skills/`. Staged folders
-under `pending/skills/` work by explicit file reference. To move the staged skills from
-the project root, use a PowerShell session with write access to the
-discovery directory. The following leaves existing destinations untouched.
-
-```powershell
-$root = (Get-Location).Path
-$destination = Join-Path $root '.agents/skills'
-[void][System.IO.Directory]::CreateDirectory($destination)
-foreach ($name in 'bloo-content-engine','bloo-brand-system','bloo-ai-news-researcher','bloo-content-writer') {
-    $source = Join-Path $root "pending/skills/$name"
-    $installed = Join-Path $destination $name
-    if (Test-Path -LiteralPath $installed) {
-        Write-Warning "Already present, check for duplicate versions of $name"
-        continue
-    }
-    if (!(Test-Path -LiteralPath "$source/SKILL.md")) { throw "Missing $source/SKILL.md" }
-    Move-Item -LiteralPath $source -Destination $installed -ErrorAction Stop
-    Get-Item -LiteralPath "$installed/SKILL.md"
-}
-```
-
-After placement, repeat the prompts by name using `$bloo-content-engine`
-and `$bloo-brand-system`. Check implicit selection independently using the
-[acceptance tests](tests/README.md). Direct use does not prove discovery.
+Use `.agents/skills/` for active Bloo skills. Report missing active skills
+as unavailable. The inactive `pending/skills/` backup is for manual
+recovery only. In a PowerShell session with permission to write to the
+active directory, review the matching backup and copy only the missing
+skill folder. Preserve the backup and verify the destination's `SKILL.md`.
+Start a fresh Codex session and use the [acceptance tests](tests/README.md)
+to check discovery and activation.
 
 ## Project map
 
-The staged motion designer provides editable timelines and a browser export
+The motion designer provides editable timelines and a browser export
 path. See [Bloo Motion Studies](templates/art-director/motion.md).
 
-The staged post designer extends the existing studio. See the
+The post designer extends the existing studio. See the
 [post design demos and export guide](templates/art-director/post-design.md).
 
-The staged 3D specialist provides individual editorial objects. See the
+The 3D specialist provides individual editorial objects. See the
 [3D demonstrations and studio guide](assets/3d-demonstrations/README.md)
 and [evaluation record](tests/bloo-3d-graphics.md).
 
-The staged 2D specialist produces individual files. See the
+The 2D specialist produces individual files. See the
 [demonstration assets and studio instructions](assets/2d-demonstrations/README.md)
 and the [evaluation record](tests/bloo-2d-graphics.md).
 
 Open the [Art Direction Studio guide](templates/art-director/README.md) for
 the local editor, demo packages and configuration format. The art director
-is staged under `pending/skills/bloo-art-director/` for use by direct path.
+uses the active skill in `.agents/skills/bloo-art-director/`.
 
 | Location | Purpose |
 | --- | --- |
@@ -77,7 +59,7 @@ is staged under `pending/skills/bloo-art-director/` for use by direct path.
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Codex conventions, proposed skill boundaries and an example request |
 | [ROADMAP.md](ROADMAP.md) | Development order and completion checks |
 | [brand/](brand/README.md) | Confirmed identity and separate open decisions |
-| `.agents/skills/` | Codex discovery location for the coordinator and brand specialist |
+| `.agents/skills/` | Codex discovery location for the coordinator and nine specialists |
 | [workflows/](workflows/README.md) | Reusable production steps and conditions for stopping |
 | [contracts/](contracts/README.md) | Information passed between steps |
 | [assets/](assets/README.md) | Shared graphic, type and media resources |

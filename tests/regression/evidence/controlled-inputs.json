@@ -1,0 +1,12 @@
+{
+  "fictional": true,
+  "window": "2026-12-22 to 2026-12-23 Asia/Colombo",
+  "sources": {
+    "PINE-S01": {"locator":"this fixture / sources / PINE-S01","published":"2026-12-22","text":"Pine release note. PDF export was introduced on 22 December for invited web beta users. No other rollout was announced."},
+    "PINE-S02": {"locator":"this fixture / sources / PINE-S02","published":"2026-12-22","text":"Alternate Pine web status bulletin for the conflict fixture only. The invited PDF export beta has been postponed and cannot yet be used."},
+    "EDU-S01": {"locator":"this fixture / sources / EDU-S01","text":"Supplied teaching model. In this example, an agent chooses a step, acts through a tool, and uses the result as feedback for its next decision."},
+    "CMP-S01": {"locator":"this fixture / sources / CMP-S01","text":"Alder scored 78% on fictional image labels."},
+    "CMP-S02": {"locator":"this fixture / sources / CMP-S02","text":"Birch scored 90% on fictional text labels."}
+  },
+  "locked_copy":"Keep the source visible."
+}

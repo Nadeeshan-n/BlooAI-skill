@@ -1,0 +1,45 @@
+{
+  "rechecks": {
+    "I06": {
+      "status": "PASS",
+      "actual_result": "10 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked."
+    },
+    "I07": {
+      "status": "PASS",
+      "actual_result": "18 byte-identical exports. XML, applicable OBJ face indices and manifest paths checked."
+    },
+    "I08": {
+      "status": "PASS",
+      "actual_result": "Preserved all six card IDs across three packages and one caption each in a data round trip: [['agents-01', 'agents-02', 'agents-03'], ['compare-01', 'compare-02'], ['release-01']]."
+    },
+    "W07": {
+      "status": "PASS",
+      "actual_result": "Generated asset agents-planning-network maps to ['agents-01'] and exports ['svg'] with editable source None."
+    },
+    "W08": {
+      "status": "PASS",
+      "actual_result": "Generated asset agents-branching-plan maps to ['agents-01'] and exports ['svg'] with editable source agents/branching-plan-v01.obj."
+    },
+    "X01": {
+      "status": "PASS",
+      "actual_result": "All exact references resolve."
+    }
+  },
+  "integrity_negative_controls": [
+    "2d-demonstrations/agents-planning-network: card case mismatch 'AGENTS-01', expected 'agents-01'",
+    "2d-demonstrations/agents-planning-network: orphaned card 'agents-99' in 'demo-agents'",
+    "2d-demonstrations/agents-planning-network: orphaned content ID 'unknown'",
+    "2d-demonstrations: duplicate IDs 'AGENTS-TOOL-COUPLER' and 'agents-tool-coupler'",
+    "2d-demonstrations/agents-planning-network: duplicate IDs 'agents-01' and 'AGENTS-01'"
+  ],
+  "studio_catalog_matches_json": true,
+  "scratch_manifest_regeneration": [
+    "2d-demonstrations: 3 exact card joins, 7 standalone references, 3 regenerated",
+    "3d-demonstrations: 3 exact card joins, 6 standalone references, 3 regenerated"
+  ],
+  "unresolved_image_ids": [],
+  "browser": {
+    "status": "BLOCKED",
+    "actual_result": "Chrome GPU process exited with -1073741790 and became unusable. Debug WebSocket failed before page load and import."
+  }
+}

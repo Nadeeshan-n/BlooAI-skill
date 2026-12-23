@@ -6,7 +6,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "3d-demo-agents",
       "imageIds": [
-        "AGENTS-01"
+        "agents-01"
       ],
       "name": "branching-plan",
       "category": "3d",
@@ -95,7 +95,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "3d-demo-agents",
       "imageIds": [
-        "AGENTS-02"
+        "agents-02"
       ],
       "name": "tool-coupler",
       "category": "3d",
@@ -184,7 +184,7 @@
       "contentId": "demo-agents",
       "creativeProjectId": "3d-demo-agents",
       "imageIds": [
-        "AGENTS-03"
+        "agents-03"
       ],
       "name": "return-loop",
       "category": "3d",
