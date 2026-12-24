@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title">
+  <title id="title">Bloo signature blue wordmark</title>
+  <rect width="1080" height="1080" fill="#526FCA"/>
+  <g transform="translate(189 396.20322580645166) scale(2.264516129032258)" fill-rule="evenodd">
+    <path fill="#FFFFFF" d="M0 0H29V31.623794781846293 A50 50 0 1 1 0 77Z M28 77a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+    <rect x="104" width="30" height="127" fill="#FFFFFF"/>
+    <path fill="#FFFFFF" d="M138 77a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z M166 77a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+    <path fill="#C4CBE1" d="M210 77a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z M238 77a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+    <path fill="#C4CBE1" d="M224 42.301296854205056 A50 50 0 0 1 224 111.69870314579495 A50 50 0 0 1 224 42.301296854205056Z"/>
+  </g>
+</svg>

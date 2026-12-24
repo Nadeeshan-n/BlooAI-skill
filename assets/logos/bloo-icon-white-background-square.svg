@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title">
+  <title id="title">Bloo double-O icon, white background</title>
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <g transform="translate(189 335.93023255813955) scale(4.0813953488372094) translate(-138 -27)" fill-rule="evenodd">
+    <path fill="#526FCA" d="M138 77a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z M166 77a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+    <path fill="#C4CBE1" d="M210 77a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z M238 77a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+    <path fill="#4057A3" d="M224 42.301296854205056 A50 50 0 0 1 224 111.69870314579495 A50 50 0 0 1 224 42.301296854205056Z"/>
+  </g>
+</svg>

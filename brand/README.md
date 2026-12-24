@@ -46,9 +46,25 @@ replacement here. An absent file or old proposal is not a retirement.
 | Special | Space Grotesk |
 | Secondary | DM Sans |
 
+## Logo
+
+The owner approved the six Concept 02 wordmarks and six standalone “oo”
+icons for regular use in Bloo content on 24 December 2026.
+
+| Variant | Wordmark SVG | Icon SVG |
+| --- | --- | --- |
+| primary | [Wordmark](../assets/logos/bloo-wordmark-primary-square.svg) | [Icon](../assets/logos/bloo-icon-primary-square.svg) |
+| white background | [Wordmark](../assets/logos/bloo-wordmark-white-background-square.svg) | [Icon](../assets/logos/bloo-icon-white-background-square.svg) |
+| dark background | [Wordmark](../assets/logos/bloo-wordmark-dark-background-square.svg) | [Icon](../assets/logos/bloo-icon-dark-background-square.svg) |
+| carbon monochrome | [Wordmark](../assets/logos/bloo-wordmark-carbon-monochrome-square.svg) | [Icon](../assets/logos/bloo-icon-carbon-monochrome-square.svg) |
+| reversed monochrome | [Wordmark](../assets/logos/bloo-wordmark-reversed-monochrome-square.svg) | [Icon](../assets/logos/bloo-icon-reversed-monochrome-square.svg) |
+| signature blue | [Wordmark](../assets/logos/bloo-wordmark-signature-blue-square.svg) | [Icon](../assets/logos/bloo-icon-signature-blue-square.svg) |
+
+Use these repository copies of the original SVGs supplied by the owner.
+
 ## Scope of approval
 
 The brief approves these names, values and roles. It leaves color proportions,
-type scales, layouts and asset treatments open. No font binaries or logo files
-are supplied here. For the system that consumes this record, see
+type scales, layouts and asset treatments open. No font binaries are bundled.
+For the system that consumes this record, see
 [architecture](../ARCHITECTURE.md).

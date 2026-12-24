@@ -11,7 +11,6 @@ continuity only.
 
 | Area | Status | Decision still needed |
 | --- | --- | --- |
-| Logo | Proposed | Provisional concept. Decide whether to keep the overlapping double “oo” wordmark and standalone icon. Final artwork and variants remain open. |
 | Mascot | Undecided | Deferred concept. Decide whether Bloo needs a mascot. The owl idea with “oo” eyes was set aside. |
 
 ## Undecided choices
@@ -21,7 +20,7 @@ All rows below have status **Undecided**.
 | Area | Open question | When it matters |
 | --- | --- | --- |
 | Positioning | Which audience promise, differentiation and evidence should recur beyond the approved AI media focus? | Public positioning copy |
-| Icon usage | Which approved icon files, variants and treatments are permitted? | First reusable icon or avatar |
+| Logo and icon usage | What placement, sizing and treatments should recur for the [approved variants](README.md#logo)? | First reusable template or avatar |
 | Readers and channels | Who is the first post for, in which language and on which platform? | First editorial brief |
 | Editorial voice | How technical should explanations be? Which examples reflect Bloo's writing voice? | First writing workflow |
 | Color and type usage | Which combinations, weights, sizes and fallback fonts should templates use? | First repeatable layout |

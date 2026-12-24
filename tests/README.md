@@ -9,8 +9,10 @@ These checks are manual and need no packages.
 2. Follow the links in the [project map](../README.md#project-map). Check
    that all local links and headings resolve.
 3. Compare the [brand record](../brand/README.md) with the owner's brief.
-   Check every color code and typeface role. Confirm the logo and mascot
-   appear only as unapproved concepts in [open decisions](../brand/open-decisions.md).
+   Check every color code and typeface role. Verify that the brand record lists
+   six approved wordmarks and six approved icons. Follow each link to its
+   SVG in `assets/logos/`. Confirm that the mascot remains undecided in
+   [open decisions](../brand/open-decisions.md).
 4. Locate `bloo-content-engine` and `bloo-brand-system` under `.agents/skills/`
    and treat `pending/skills/` as an inactive recovery backup.
    Confirm the folder name matches the front matter, all relative links
